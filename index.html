@@ -232,7 +232,6 @@ nav.tabs button{text-transform:uppercase;letter-spacing:.1em;font-size:.66rem}
       <div class="ages" id="age-chips"></div>
       <div class="filters" id="small-filters"></div>
       <div class="roots-note" id="roots-note">Sensory-friendly picks, gathered with love for families like ours. More resources for your awesome child and your road home live at <a href="https://rootedrisinghome.com" target="_blank" rel="noopener">Rooted &amp; Rising</a>.</div>
-      <div class="roots-note" id="culture-note">Black culture, Black-owned, everybody welcome. Gathered with love, refreshed every Sunday.</div>
     </section>
     <div id="event-list"></div>
   </div>
@@ -381,7 +380,6 @@ function tagHtml(e){
   const t=[];
   if(isFree(e))t.push('<span class="tag free">Free</span>');
   if((e.tags||[]).includes("sensory"))t.push('<span class="tag sensory">Sensory-friendly</span>');
-  if((e.tags||[]).includes("culture"))t.push('<span class="tag">For the Culture</span>');
   if(isKids(e))t.push('<span class="tag">Kids</span>');
   if((e.tags||[]).includes("outdoor"))t.push('<span class="tag">Outdoors</span>');
   if((e.tags||[]).includes("live-music")||e.category==="Music")t.push('<span class="tag">Live music</span>');
@@ -489,13 +487,12 @@ async function loadWeather(){
 }
 const BIG=[["kids","Kids and family"],["date-night","Date night"],["free","Free"],["outdoors","Outdoors"],["sensory","Sensory-friendly"]];
 const AGES=[["babies-toddlers","Babies and toddlers"],["kids-4-10","Kids 4 to 10"],["tweens-teens","Tweens and teens"]];
-const SMALL=[["culture","For the Culture"],["music","Live music"],["food","Food and drink"],["fitness","Fitness"],["networking","Networking"]];
+const SMALL=[["music","Live music"],["food","Food and drink"],["fitness","Fitness"],["networking","Networking"]];
 function renderFilters(){
   $("#big-filters").innerHTML=BIG.map(([k,label])=>'<button class="chip'+(state.big.has(k)?" on":"")+'" type="button" data-big="'+k+'">'+label+'</button>').join("");
   $("#age-chips").innerHTML=AGES.map(([k,label])=>'<button class="chip small'+(state.ages.has(k)?" on":"")+'" type="button" data-age="'+k+'">'+label+'</button>').join("");
   $("#age-chips").classList.toggle("show",state.big.has("kids"));
   $("#roots-note").classList.toggle("show",state.big.has("sensory"));
-  $("#culture-note").classList.toggle("show",state.chips.has("culture"));
   const cities=["San Antonio","Boerne","New Braunfels"].map(c=>
     '<button class="chip small'+(state.city===c?" on":"")+'" type="button" data-city="'+c+'">'+c+'</button>').join("");
   $("#small-filters").innerHTML=SMALL.map(([k,label])=>'<button class="chip small'+(state.chips.has(k)?" on":"")+'" type="button" data-chip="'+k+'">'+label+'</button>').join("")+cities;

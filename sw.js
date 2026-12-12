@@ -1,4 +1,4 @@
-const CACHE = "property-social-v4";
+const CACHE = "property-social-v5";
 self.addEventListener("install", event => { self.skipWaiting(); });
 self.addEventListener("activate", event => {
   event.waitUntil(caches.keys().then(keys =>
