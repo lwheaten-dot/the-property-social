@@ -380,6 +380,7 @@ function tagHtml(e){
   const t=[];
   if(isFree(e))t.push('<span class="tag free">Free</span>');
   if((e.tags||[]).includes("sensory"))t.push('<span class="tag sensory">Sensory-friendly</span>');
+  if((e.tags||[]).includes("culture"))t.push('<span class="tag">For the Culture</span>');
   if(isKids(e))t.push('<span class="tag">Kids</span>');
   if((e.tags||[]).includes("outdoor"))t.push('<span class="tag">Outdoors</span>');
   if((e.tags||[]).includes("live-music")||e.category==="Music")t.push('<span class="tag">Live music</span>');
@@ -445,6 +446,7 @@ function matches(e){
   }
   if(state.ages.size){const ages=e.ages||[]; if(!ages.some(a=>state.ages.has(a)||a==="all-ages"))return false;}
   for(const c of state.chips){
+    if(c==="culture"&&!(e.tags||[]).includes("culture"))return false;
     if(c==="music"&&!(e.category==="Music"||(e.tags||[]).includes("live-music")))return false;
     if(c==="food"&&e.category!=="Food & Drink")return false;
     if(c==="fitness"&&e.category!=="Sports & Fitness")return false;
@@ -486,7 +488,7 @@ async function loadWeather(){
 }
 const BIG=[["kids","Kids and family"],["date-night","Date night"],["free","Free"],["outdoors","Outdoors"],["sensory","Sensory-friendly"]];
 const AGES=[["babies-toddlers","Babies and toddlers"],["kids-4-10","Kids 4 to 10"],["tweens-teens","Tweens and teens"]];
-const SMALL=[["music","Live music"],["food","Food and drink"],["fitness","Fitness"],["networking","Networking"]];
+const SMALL=[["culture","For the Culture"],["music","Live music"],["food","Food and drink"],["fitness","Fitness"],["networking","Networking"]];
 function renderFilters(){
   $("#big-filters").innerHTML=BIG.map(([k,label])=>'<button class="chip'+(state.big.has(k)?" on":"")+'" type="button" data-big="'+k+'">'+label+'</button>').join("");
   $("#age-chips").innerHTML=AGES.map(([k,label])=>'<button class="chip small'+(state.ages.has(k)?" on":"")+'" type="button" data-age="'+k+'">'+label+'</button>').join("");

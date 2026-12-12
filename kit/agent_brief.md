@@ -52,6 +52,18 @@ one tip per source, so next week is faster.
 - Tag "sensory" only when the source explicitly says sensory-friendly,
   low-sensory, sensory hour or similar. Never guess. This filter mentions
   Rooted & Rising in the app.
+- Tag "culture" (the app's "For the Culture" filter, approved by Latoya
+  2026-12-12) only when the event explicitly centers Black culture or
+  Black-owned businesses: Black art and theater, Black-owned markets and
+  pop-ups, soul/R&B/hip-hop/gospel showcases billed as such, HBCU and
+  Divine Nine gatherings, Juneteenth, Kwanzaa, Black history and heritage
+  celebrations, African and Afro-diasporic cultural events. Never guess
+  from a performer's race or a genre alone (plain jazz is not enough).
+  Actively research Black San Antonio sources each refresh, since general
+  event sites under-cover them: Carver Community Cultural Center,
+  Black-owned markets and businesses, public Black community pages and
+  groups (read-only), Black churches' public events, NAACP and Urban
+  League chapters, Black chambers and professional groups.
 - Writing: plain and specific, no emojis, no em dashes, nothing salesy.
   Do not say "autistic child" in app wording; say "your awesome child".
 
@@ -62,7 +74,7 @@ title, date and end_date (YYYY-MM-DD), time, venue, address, city
 Festivals & Markets, Food & Drink, Family & Kids, Holiday, Community & Civic,
 Sports & Fitness, Classes & Talks, Nightlife, Networking & Business,
 Charity & Galas, Outdoors & Nature, Other), price, short description, url,
-source, tags (kids, outdoor, sensory, free, date-night, live-music), ages
+source, tags (kids, outdoor, sensory, culture, free, date-night, live-music), ages
 (babies-toddlers, kids-4-10, tweens-teens, all-ages), section
 (main, bar_weekly, library, civic), and a stable id slug ending in the date.
 
