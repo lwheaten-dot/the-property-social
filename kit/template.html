@@ -232,6 +232,7 @@ nav.tabs button{text-transform:uppercase;letter-spacing:.1em;font-size:.66rem}
       <div class="ages" id="age-chips"></div>
       <div class="filters" id="small-filters"></div>
       <div class="roots-note" id="roots-note">Sensory-friendly picks, gathered with love for families like ours. More resources for your awesome child and your road home live at <a href="https://rootedrisinghome.com" target="_blank" rel="noopener">Rooted &amp; Rising</a>.</div>
+      <div class="roots-note" id="culture-note">Black culture, Black-owned, everybody welcome. Gathered with love, refreshed every Sunday.</div>
     </section>
     <div id="event-list"></div>
   </div>
@@ -494,6 +495,7 @@ function renderFilters(){
   $("#age-chips").innerHTML=AGES.map(([k,label])=>'<button class="chip small'+(state.ages.has(k)?" on":"")+'" type="button" data-age="'+k+'">'+label+'</button>').join("");
   $("#age-chips").classList.toggle("show",state.big.has("kids"));
   $("#roots-note").classList.toggle("show",state.big.has("sensory"));
+  $("#culture-note").classList.toggle("show",state.chips.has("culture"));
   const cities=["San Antonio","Boerne","New Braunfels"].map(c=>
     '<button class="chip small'+(state.city===c?" on":"")+'" type="button" data-city="'+c+'">'+c+'</button>').join("");
   $("#small-filters").innerHTML=SMALL.map(([k,label])=>'<button class="chip small'+(state.chips.has(k)?" on":"")+'" type="button" data-chip="'+k+'">'+label+'</button>').join("")+cities;
