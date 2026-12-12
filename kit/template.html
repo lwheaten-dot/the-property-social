@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Property Social - San Antonio, Boerne and New Braunfels events by Latoya Wheaten</title>
+<meta name="description" content="Every public event worth leaving the house for in San Antonio, Boerne and New Braunfels, picked by Latoya Wheaten.">
+<meta name="theme-color" content="#5c1023">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Property Social">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --burgundy:#6b1229; --burgundy-deep:#4a0c1d; --gold:#c9a24b; --gold-soft:#e8d5a8;
+  --bg:#faf5ec; --surface:#fffdf8; --surface2:#f3ead9; --text:#2b1a1e; --muted:#7a6560;
+  --border:#e6d9c4; --shadow:0 2px 14px rgba(74,12,29,.10); --radius:18px;
+  --city-sa:#6b1229; --city-boerne:#b8862b; --city-nb:#7a4a63;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#171013; --surface:#24181d; --surface2:#2f2027; --text:#f6ecec; --muted:#c4a9a4;
+    --border:#45303a; --shadow:0 2px 14px rgba(0,0,0,.45); --gold:#d9b45f; --gold-soft:#5a4720;
+    --city-sa:#d96a8a; --city-boerne:#d9b45f; --city-nb:#c99bb8; }
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0; background:var(--bg); color:var(--text); font-family:Jost,-apple-system,system-ui,sans-serif; font-size:16px; line-height:1.45; padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+h1,h2,h3,.display{font-family:"Cormorant Garamond",Georgia,serif; margin:0}
+a{color:var(--burgundy)} @media (prefers-color-scheme:dark){a{color:var(--gold)}}
+button{font:inherit; cursor:pointer}
+.wrap{max-width:760px; margin:0 auto; padding:0 16px}
+header.hero{background:linear-gradient(150deg,var(--burgundy-deep),var(--burgundy) 60%,#7d1a36); color:#fdf6e9; padding:calc(20px + env(safe-area-inset-top)) 0 22px; border-bottom:4px solid var(--gold)}
+.hero .wrap{display:flex; gap:16px; align-items:center}
+.hero img{width:96px; height:96px; object-position:center 28%; border-radius:50%; object-fit:cover; border:3px solid var(--gold); flex:none}
+.hero .by{font-size:.8rem; letter-spacing:.24em; text-transform:uppercase; color:var(--gold-soft); font-weight:600}
+.hero h1{font-size:2.35rem; font-weight:600; letter-spacing:.01em; line-height:1.05; margin:2px 0 4px}
+.hero .cities{font-weight:600; color:#f3e2c2}
+.hero .count{margin-top:6px; font-size:.95rem; color:#f8ecd4}
+section{margin:22px 0}
+.sec-head{display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:10px}
+.sec-head h2{font-size:1.75rem; font-weight:600; letter-spacing:.01em}
+.sec-head .sub{color:var(--muted); font-size:.9rem}
+.tip{background:var(--surface); border:1px solid var(--border); border-left:6px solid var(--gold); border-radius:var(--radius); padding:16px 18px; box-shadow:var(--shadow)}
+.tip .label{font-size:.78rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--burgundy)}
+@media (prefers-color-scheme:dark){.tip .label{color:var(--gold)}}
+.tip p{margin:6px 0 0; font-size:1.02rem}
+.rail{display:flex; gap:12px; overflow-x:auto; padding:4px 16px 14px; margin:0 -16px; scroll-snap-type:x mandatory; scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.pick{flex:0 0 78%; max-width:320px; scroll-snap-align:start; background:var(--surface); border:1px solid var(--border); border-top:5px solid var(--gold); border-radius:var(--radius); padding:16px; box-shadow:var(--shadow); text-align:left; color:var(--text)}
+.pick .when{font-weight:700; color:var(--burgundy); font-size:.88rem; text-transform:uppercase; letter-spacing:.06em}
+@media (prefers-color-scheme:dark){.pick .when{color:var(--gold)}}
+.pick h3{font-size:1.4rem; font-weight:600; margin:6px 0}
+.pick .where{color:var(--muted); font-size:.92rem}
+.pick .line{margin-top:8px; font-size:.96rem}
+.pick .price{margin-top:10px; font-weight:700}
+.daystrip{display:flex; gap:8px; overflow-x:auto; padding:4px 16px 10px; margin:0 -16px; scrollbar-width:none}
+.daystrip::-webkit-scrollbar{display:none}
+.day{flex:0 0 64px; min-height:84px; border-radius:16px; border:1px solid var(--border); background:var(--surface); color:var(--text); padding:8px 4px; text-align:center}
+.day .dow{font-size:.72rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+.day .num{font-family:"Cormorant Garamond",Georgia,serif; font-size:1.35rem; font-weight:700; line-height:1.1}
+.day .meta{font-size:.72rem; color:var(--muted); line-height:1.3}
+.day.on{background:var(--burgundy); color:#fdf6e9; border-color:var(--burgundy)}
+.day.on .dow,.day.on .meta{color:var(--gold-soft)}
+.search{width:100%; padding:15px 18px; border-radius:999px; border:1px solid var(--border); background:var(--surface); color:var(--text); font-size:1rem; box-shadow:var(--shadow)}
+.filters{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+.chip{min-height:48px; padding:10px 18px; border-radius:999px; border:1.5px solid var(--burgundy); background:transparent; color:var(--burgundy); font-weight:700}
+@media (prefers-color-scheme:dark){.chip{border-color:var(--gold); color:var(--gold)}}
+.chip.on{background:var(--burgundy); color:#fdf6e9}
+@media (prefers-color-scheme:dark){.chip.on{background:var(--gold); color:#24181d}}
+.chip.small{min-height:42px; padding:8px 14px; font-size:.9rem; font-weight:600; border-color:var(--border); color:var(--text); background:var(--surface)}
+.chip.small.on{background:var(--gold); border-color:var(--gold); color:#2b1a1e}
+.ages{display:none; flex-wrap:wrap; gap:8px; margin-top:10px}
+.ages.show{display:flex}
+.roots-note{display:none; margin-top:12px; background:var(--surface2); border-radius:14px; padding:12px 16px; font-size:.94rem}
+.roots-note.show{display:block}
+.day-group h2{font-size:1.6rem; font-weight:600; margin:26px 0 4px}
+.day-group .day-sub{color:var(--muted); font-size:.9rem; margin-bottom:12px}
+.card{position:relative; background:var(--surface); border:1px solid var(--border); border-left:6px solid var(--city-sa); border-radius:var(--radius); padding:15px 52px 15px 16px; margin-bottom:12px; box-shadow:var(--shadow); cursor:pointer}
+.card.boerne{border-left-color:var(--city-boerne)} .card.nb{border-left-color:var(--city-nb)}
+.card .top{display:flex; gap:10px; align-items:flex-start}
+.card .icon{flex:none; width:38px; height:38px; border-radius:12px; background:var(--surface2); display:grid; place-items:center; color:var(--burgundy)}
+@media (prefers-color-scheme:dark){.card .icon{color:var(--gold)}}
+.card .icon svg{width:21px; height:21px}
+.card h3{font-size:1.32rem; font-weight:600; line-height:1.25}
+.card .when{font-weight:700; font-size:.9rem; color:var(--burgundy)}
+@media (prefers-color-scheme:dark){.card .when{color:var(--gold)}}
+.card .where{color:var(--muted); font-size:.93rem; margin-top:2px}
+.card .where button{background:none; border:none; padding:0; color:inherit; font:inherit; text-decoration:underline; text-underline-offset:3px}
+.tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:9px}
+.tag{font-size:.74rem; font-weight:700; letter-spacing:.04em; padding:4px 9px; border-radius:999px; background:var(--surface2); color:var(--text)}
+.tag.free{background:var(--gold); color:#2b1a1e}
+.tag.sensory{background:var(--burgundy); color:#fdf6e9}
+.heart{position:absolute; top:10px; right:10px; width:44px; height:44px; border-radius:50%; border:1px solid var(--border); background:var(--surface); display:grid; place-items:center; color:var(--muted)}
+.heart svg{width:21px; height:21px}
+.heart.saved{color:var(--burgundy); border-color:var(--burgundy)}
+.heart.saved svg path{fill:currentColor}
+@media (prefers-color-scheme:dark){.heart.saved{color:#e58aa5; border-color:#e58aa5}}
+.details{display:none; margin-top:12px; padding-top:12px; border-top:1px dashed var(--border); cursor:default}
+.card.open .details{display:block}
+.details p{margin:0 0 10px}
+.details .addr{color:var(--muted); font-size:.92rem}
+.actions{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+.actions a,.actions button{min-height:46px; display:inline-flex; align-items:center; padding:10px 16px; border-radius:999px; border:1.5px solid var(--burgundy); background:transparent; color:var(--burgundy); font-weight:700; text-decoration:none; font-size:.92rem}
+@media (prefers-color-scheme:dark){.actions a,.actions button{border-color:var(--gold); color:var(--gold)}}
+.actions .primary{background:var(--burgundy); color:#fdf6e9}
+@media (prefers-color-scheme:dark){.actions .primary{background:var(--gold); color:#24181d}}
+.showall{width:100%; min-height:50px; border-radius:14px; border:1.5px dashed var(--gold); background:transparent; color:var(--text); font-weight:700; margin-bottom:8px}
+.empty{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:28px 20px; text-align:center; color:var(--muted)}
+.toast{position:fixed; left:50%; bottom:calc(96px + env(safe-area-inset-bottom)); transform:translateX(-50%) translateY(20px); background:var(--burgundy-deep); color:#fdf6e9; padding:12px 20px; border-radius:999px; font-weight:600; opacity:0; pointer-events:none; transition:.25s; z-index:60; max-width:90vw; text-align:center}
+.toast.show{opacity:1; transform:translateX(-50%)}
+nav.tabs{position:fixed; left:0; right:0; bottom:0; z-index:50; background:var(--surface); border-top:1px solid var(--border); display:flex; padding-bottom:env(safe-area-inset-bottom)}
+nav.tabs button{flex:1; min-height:64px; background:none; border:none; color:var(--muted); font-size:.72rem; font-weight:700; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px}
+nav.tabs button svg{width:23px; height:23px}
+nav.tabs button.on{color:var(--burgundy)}
+@media (prefers-color-scheme:dark){nav.tabs button.on{color:var(--gold)}}
+.view{display:none} .view.on{display:block}
+.cal-head{display:flex; align-items:center; justify-content:space-between; margin:20px 0 12px}
+.cal-head button{width:48px; height:48px; border-radius:50%; border:1px solid var(--border); background:var(--surface); color:var(--text); font-size:1.2rem}
+.cal-grid{display:grid; grid-template-columns:repeat(7,1fr); gap:6px}
+.cal-grid .dow{text-align:center; font-size:.72rem; font-weight:700; color:var(--muted); text-transform:uppercase; padding:4px 0}
+.cal-cell{min-height:58px; border-radius:12px; border:1px solid var(--border); background:var(--surface); color:var(--text); padding:6px; text-align:left; font-weight:700}
+.cal-cell .n{display:block; font-size:.72rem; font-weight:600; color:var(--muted); margin-top:2px}
+.cal-cell.busy{background:var(--gold-soft)}
+.cal-cell.busiest{background:var(--burgundy); color:#fdf6e9}
+.cal-cell.busiest .n{color:var(--gold-soft)}
+.cal-cell.blank{border:none; background:none}
+.list-card{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:16px 18px; margin-bottom:12px; box-shadow:var(--shadow)}
+.list-card h3{font-size:1.32rem; font-weight:600; margin-bottom:4px}
+.list-card p{margin:4px 0; color:var(--muted); font-size:.94rem}
+.venue-row{display:flex; justify-content:space-between; align-items:center; gap:12px; width:100%; text-align:left; background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:14px 16px; margin-bottom:8px; color:var(--text); min-height:56px}
+.venue-row .n{color:var(--muted); font-size:.88rem; white-space:nowrap}
+form .field{margin-bottom:12px}
+form label{display:block; font-weight:700; font-size:.9rem; margin-bottom:5px}
+form input,form textarea,form select{width:100%; padding:14px; border-radius:12px; border:1px solid var(--border); background:var(--bg); color:var(--text); font:inherit}
+.btn{width:100%; min-height:54px; border:none; border-radius:14px; background:var(--burgundy); color:#fdf6e9; font-weight:700; font-size:1rem}
+.btn.gold{background:var(--gold); color:#2b1a1e}
+.move{background:linear-gradient(150deg,var(--burgundy-deep),var(--burgundy)); color:#fdf6e9; border-radius:var(--radius); padding:20px; margin:22px 0}
+.move h2{font-size:1.75rem; font-weight:600; margin-bottom:6px}
+.move a{color:var(--gold-soft); font-weight:700}
+footer{color:var(--muted); font-size:.88rem; padding:10px 0 30px; border-top:1px solid var(--border); margin-top:26px}
+.install{display:none; background:var(--surface2); border:1px solid var(--border); border-radius:14px; padding:12px 16px; margin-top:16px; font-size:.93rem}
+.install.show{display:flex; gap:12px; align-items:center; justify-content:space-between}
+.install button{flex:none; min-height:44px; padding:8px 14px; border-radius:999px; border:1px solid var(--border); background:var(--surface); color:var(--text); font-weight:700}
+.back{min-height:48px; padding:10px 18px; border-radius:999px; border:1.5px solid var(--burgundy); background:transparent; color:var(--burgundy); font-weight:700; margin:18px 0 6px}
+@media (prefers-color-scheme:dark){.back{border-color:var(--gold); color:var(--gold)}}
+
+/* Dramatic editorial type, chosen by Latoya 2026-12-12 */
+.hero{padding-bottom:28px}
+.hero h1{font-family:Italiana,serif;font-size:2.9rem;text-transform:uppercase;letter-spacing:.05em;line-height:1}
+.hero .by{letter-spacing:.34em}
+.hero .cities{text-transform:uppercase;letter-spacing:.22em;font-size:.82rem;margin-top:6px}
+.hero .count{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.12rem}
+.sec-head{border-bottom:1px solid var(--gold);padding-bottom:8px}
+.sec-head h2{font-family:"Playfair Display",serif;font-weight:700;font-size:1.95rem}
+.sec-head .sub{text-transform:uppercase;letter-spacing:.18em;font-size:.72rem}
+.tip .label{letter-spacing:.3em}
+.tip p{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.28rem;line-height:1.35}
+.pick{border-top-width:7px}
+.pick .when{letter-spacing:.2em;font-size:.78rem}
+.pick h3{font-family:"Playfair Display",serif;font-weight:700}
+.pick .line{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.18rem;color:var(--burgundy)}
+@media (prefers-color-scheme:dark){.pick .line{color:var(--gold)}}
+.card .when{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem}
+.day-group h2{font-family:"Playfair Display",serif;font-weight:700}
+.chip{text-transform:uppercase;letter-spacing:.08em;font-size:.86rem}
+nav.tabs button{text-transform:uppercase;letter-spacing:.1em;font-size:.66rem}
+.move h2{font-family:Italiana,serif;text-transform:uppercase;letter-spacing:.05em;font-size:2rem}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <img src="latoya.jpg" alt="Latoya Wheaten">
+    <div>
+      <div class="by">by Latoya Wheaten</div>
+      <h1>The Property Social</h1>
+      <div class="cities">San Antonio &middot; Boerne &middot; New Braunfels</div>
+      <div class="count" id="hero-count">Loading this month in town.</div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="install" id="install-tip">
+    <span>Keep this on your phone. Tap Share, then Add to Home Screen.</span>
+    <button id="install-dismiss" type="button">Got it</button>
+  </div>
+
+  <div class="view on" id="view-events">
+    <section>
+      <div class="tip">
+        <div class="label">Local tip from Latoya</div>
+        <p id="tip-text"></p>
+      </div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>Latoya's Picks</h2><span class="sub">Worth leaving the house for</span></div>
+      <div class="rail" id="picks-rail"></div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>Find your day</h2><span class="sub">Next 21 days</span></div>
+      <div class="daystrip" id="daystrip"></div>
+      <input class="search" id="search" type="search" placeholder="Search events, venues, neighborhoods" aria-label="Search events">
+      <div class="filters" id="big-filters"></div>
+      <div class="ages" id="age-chips"></div>
+      <div class="filters" id="small-filters"></div>
+      <div class="roots-note" id="roots-note">Sensory-friendly picks, gathered with love for families like ours. More resources for your awesome child and your road home live at <a href="https://rootedrisinghome.com" target="_blank" rel="noopener">Rooted &amp; Rising</a>.</div>
+    </section>
+    <div id="event-list"></div>
+  </div>
+
+  <div class="view" id="view-calendar">
+    <div class="cal-head">
+      <button id="cal-prev" type="button" aria-label="Previous month">&#8249;</button>
+      <h2 id="cal-title" class="display"></h2>
+      <button id="cal-next" type="button" aria-label="Next month">&#8250;</button>
+    </div>
+    <div class="cal-grid" id="cal-grid"></div>
+    <p style="color:var(--muted);font-size:.92rem">Gold days are busy. Burgundy days are the busiest. Tap a day to see what is on.</p>
+  </div>
+
+  <div class="view" id="view-music">
+    <section>
+      <div class="sec-head"><h2>Live music</h2><span class="sub">Every stage we could find</span></div>
+      <div id="music-list"></div>
+    </section>
+  </div>
+
+  <div class="view" id="view-plans">
+    <section>
+      <div class="sec-head"><h2>My Plans</h2><span class="sub">Saved on this phone</span></div>
+      <div id="plans-list"></div>
+      <div id="followed-wrap"></div>
+    </section>
+  </div>
+
+  <div class="view" id="view-venue">
+    <button class="back" id="venue-back" type="button">&#8249; Back</button>
+    <section>
+      <div class="sec-head"><h2 id="venue-name"></h2></div>
+      <p id="venue-meta" style="color:var(--muted)"></p>
+      <button class="btn gold" id="venue-follow" type="button">Follow this venue</button>
+      <div id="venue-events" style="margin-top:18px"></div>
+    </section>
+  </div>
+
+  <div class="view" id="view-more">
+    <section>
+      <div class="sec-head"><h2>New in town</h2><span class="sub">Fresh doors, fresh menus</span></div>
+      <div id="openings-list"></div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>Weekly bar nights</h2></div>
+      <div id="bar-list"></div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>Library classes</h2></div>
+      <div id="library-list"></div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>City meetings</h2></div>
+      <div id="civic-list"></div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>All venues</h2><span class="sub">A to Z</span></div>
+      <div id="venues-list"></div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>Add your event</h2></div>
+      <div class="list-card">
+        <p>Tell me what is happening and I will take a look for the next refresh.</p>
+        <form id="add-form">
+          <div class="field"><label for="af-title">Event name</label><input id="af-title" required></div>
+          <div class="field"><label for="af-when">Date and time</label><input id="af-when" placeholder="Saturday, January 3 at 7 PM" required></div>
+          <div class="field"><label for="af-where">Venue and city</label><input id="af-where" required></div>
+          <div class="field"><label for="af-link">Event link</label><input id="af-link" type="url" placeholder="https://"></div>
+          <div class="field"><label for="af-note">Anything else</label><textarea id="af-note" rows="3"></textarea></div>
+          <button class="btn" type="submit" id="add-submit">Send it to Latoya</button>
+        </form>
+      </div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>The weekend email</h2></div>
+      <div class="list-card">
+        <p>One short email on Thursday with the weekend's best picks. No noise, just plans.</p>
+        <form id="email-form">
+          <div class="field"><label for="ef-email">Your email</label><input id="ef-email" type="email" required placeholder="you@example.com"></div>
+          <button class="btn gold" type="submit">Sign me up</button>
+        </form>
+      </div>
+    </section>
+    <section>
+      <button class="btn" id="share-app" type="button">Share the app</button>
+    </section>
+    <div class="move">
+      <h2>Thinking about a move?</h2>
+      <p>I help San Antonio families find a home that fits real life, sensory needs and all. That work lives at <a href="https://rootedrisinghome.com" target="_blank" rel="noopener">Rooted &amp; Rising</a>, and I would love to help you too.</p>
+      <p><strong>Latoya Wheaten</strong><br>
+      <a href="tel:+17266105064">726-610-5064</a><br>
+      <a href="mailto:L.Wheaten@KW.com">L.Wheaten@KW.com</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>Made by Latoya Wheaten, your San Antonio Realtor. Times change, check the event page before you go.</p>
+    <p id="updated-line"></p>
+    <p>River City Team &middot; KW Heritage</p>
+  </footer>
+</main>
+<nav class="tabs" id="tabs"></nav>
+<div class="toast" id="toast"></div>
+<script>
+const DATA = /*__DATA__*/{"events":[],"picks":[],"tip":"","openings":[],"updated":"","codes":{}}/*__END_DATA__*/;
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const todayStr=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const parseDate=s=>{const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
+const fmtDay=s=>parseDate(s).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
+const fmtShort=s=>parseDate(s).toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});
+const isFree=e=>/^(free|\$0)/i.test((e.price||"").trim());
+const isKids=e=>(e.tags||[]).includes("kids")||e.category==="Family & Kids";
+const pickIds=new Set((DATA.picks||[]).map(p=>p.id));
+const pickLine={}; (DATA.picks||[]).forEach(p=>pickLine[p.id]=p.line);
+const allEvents=(DATA.events||[]).filter(e=>e.date>=todayStr()||(e.end_date&&e.end_date>=todayStr()));
+const mainEvents=allEvents.filter(e=>(e.section||"main")==="main");
+const byId={}; allEvents.forEach(e=>byId[e.id]=e);
+let saved=new Set(JSON.parse(localStorage.getItem("tps-plans")||"[]"));
+let followed=new Set(JSON.parse(localStorage.getItem("tps-venues")||"[]"));
+const state={q:"",big:new Set(),ages:new Set(),chips:new Set(),city:"",day:"",showAll:new Set()};
+let toastTimer;
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),2400)}
+function timeScore(e){const m=(e.time||"").match(/(\d{1,2})(?::(\d{2}))?\s*(AM|PM)?/i);if(!m)return 12*60;let h=+m[1]%12;if(/pm/i.test(m[3]||""))h+=12;return h*60+(+m[2]||0)}
+function rank(e){return (pickIds.has(e.id)?100:0)+((e.tags||[]).includes("sensory")?12:0)+(isFree(e)?6:0)+(isKids(e)?4:0)-timeScore(e)/10000}
+const ICONS={
+"Music":'<path d="M9 18V5l10-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/>',
+"Arts & Theater":'<path d="M4 5h16v6a8 8 0 0 1-16 0z"/><circle cx="9" cy="9" r=".6"/><circle cx="15" cy="9" r=".6"/><path d="M9 13c1 1 5 1 6 0"/>',
+"Festivals & Markets":'<path d="M4 10l2-5h12l2 5"/><path d="M4 10a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 6 0 2.5 2.5 0 0 0 5 0"/><path d="M6 14v6h12v-6"/>',
+"Food & Drink":'<path d="M7 3v8M5 3v4a2 2 0 0 0 4 0V3M7 11v10"/><path d="M17 3c-2 0-3 3-3 6 0 2 1 3 3 3v9"/>',
+"Family & Kids":'<circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.2"/><path d="M4 20c0-3 2.5-5 5-5s5 2 5 5M15 15.5c2.8-.3 5 1.6 5 4.5"/>',
+"Holiday":'<path d="M12 3l2 4 4.5.5L15 11l1 4.5L12 13l-4 2.5L9 11 5.5 7.5 10 7z"/><path d="M12 15v6"/>',
+"Community & Civic":'<path d="M4 20h16M6 20v-8M10 20v-8M14 20v-8M18 20v-8M3 12l9-6 9 6z"/>',
+"Sports & Fitness":'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5c3 2.5 3 14.5 0 17M12 3.5c-3 2.5-3 14.5 0 17M4 9h16M4 15h16"/>',
+"Classes & Talks":'<path d="M5 4h13v16H5z"/><path d="M5 4v16M9 8h6M9 12h6"/>',
+"Nightlife":'<path d="M20 14A8.5 8.5 0 1 1 10 4a7 7 0 0 0 10 10z"/>',
+"Networking & Business":'<rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a3 3 0 0 1 6 0v2M3 13h18"/>',
+"Charity & Galas":'<path d="M12 20s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/>',
+"Outdoors & Nature":'<path d="M12 21v-7"/><path d="M12 14C12 9 9 5 4 4c0 6 3 10 8 10zM12 11c0-4 2.5-7 7-8 0 5-2.5 8-7 8z"/>',
+"Other":'<circle cx="12" cy="12" r="8.5"/><path d="M12 8v.5M12 11v5"/>'};
+const icon=c=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICONS[c]||ICONS.Other)+'</svg>';
+const heartSvg='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/></svg>';
+const venueCounts={}; mainEvents.forEach(e=>{if(e.venue)venueCounts[e.venue]=(venueCounts[e.venue]||0)+1});
+function tagHtml(e){
+  const t=[];
+  if(isFree(e))t.push('<span class="tag free">Free</span>');
+  if((e.tags||[]).includes("sensory"))t.push('<span class="tag sensory">Sensory-friendly</span>');
+  if(isKids(e))t.push('<span class="tag">Kids</span>');
+  if((e.tags||[]).includes("outdoor"))t.push('<span class="tag">Outdoors</span>');
+  if((e.tags||[]).includes("live-music")||e.category==="Music")t.push('<span class="tag">Live music</span>');
+  t.push('<span class="tag">'+esc(e.city)+'</span>');
+  if(e.price&&!isFree(e))t.push('<span class="tag">'+esc(e.price)+'</span>');
+  return t.join("");
+}
+function gcalUrl(e){
+  const d=e.date.replace(/-/g,""); let start=d+"T170000", end=d+"T190000";
+  const m=(e.time||"").match(/(\d{1,2})(?::(\d{2}))?\s*(AM|PM)/i);
+  if(m){let h=+m[1]%12; if(/pm/i.test(m[3]))h+=12; const mm=m[2]||"00";
+    start=d+"T"+String(h).padStart(2,"0")+mm+"00";
+    end=d+"T"+String((h+2)%24).padStart(2,"0")+mm+"00";}
+  const q=new URLSearchParams({action:"TEMPLATE",text:e.title,dates:start+"/"+end,
+    details:(e.description||"")+"\n"+(e.url||""),location:[e.venue,e.address,e.city].filter(Boolean).join(", ")});
+  return "https://calendar.google.com/calendar/render?"+q.toString();
+}
+function cardHtml(e,showDate){
+  const cls=e.city==="Boerne"?"boerne":e.city==="New Braunfels"?"nb":"";
+  const venueBtn=venueCounts[e.venue]>=2
+    ? '<button type="button" data-venue="'+esc(e.venue)+'">'+esc(e.venue)+'</button>' : esc(e.venue);
+  return '<article class="card '+cls+'" id="e-'+esc(e.id)+'" data-id="'+esc(e.id)+'">'
+    +'<button class="heart'+(saved.has(e.id)?" saved":"")+'" type="button" data-heart="'+esc(e.id)+'" aria-label="Save '+esc(e.title)+' to My Plans">'+heartSvg+'</button>'
+    +'<div class="top"><div class="icon">'+icon(e.category)+'</div><div>'
+    +'<div class="when">'+(showDate?esc(fmtShort(e.date))+" &middot; ":"")+esc(e.time||"Time on event page")+'</div>'
+    +'<h3>'+esc(e.title)+'</h3>'
+    +'<div class="where">'+venueBtn+(e.city?" &middot; "+esc(e.city):"")+'</div>'
+    +'<div class="tags">'+tagHtml(e)+'</div>'
+    +'</div></div>'
+    +'<div class="details"><p>'+esc(e.description||"")+'</p>'
+    +(e.address?'<p class="addr">'+esc(e.address)+'</p>':"")
+    +'<div class="actions">'
+    +'<a class="primary" href="'+esc(gcalUrl(e))+'" target="_blank" rel="noopener">Add to calendar</a>'
+    +'<a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([e.venue,e.address,e.city,"TX"].filter(Boolean).join(", "))+'" target="_blank" rel="noopener">Directions</a>'
+    +'<button type="button" data-share="'+esc(e.id)+'">Share</button>'
+    +(e.url?'<a href="'+esc(e.url)+'" target="_blank" rel="noopener">Event page</a>':"")
+    +'</div></div></article>';
+}
+function groupHtml(events,limitPerDay){
+  if(!events.length)return '<div class="empty">Nothing here. Try clearing a filter.</div>';
+  const groups={}; events.forEach(e=>{(groups[e.date]=groups[e.date]||[]).push(e)});
+  return Object.keys(groups).sort().map(date=>{
+    const list=groups[date].slice().sort((a,b)=>rank(b)-rank(a));
+    const showAll=state.showAll.has(date)||!limitPerDay;
+    const shown=showAll?list:list.slice(0,limitPerDay);
+    let h='<div class="day-group"><h2>'+esc(fmtDay(date))+'</h2><div class="day-sub">'+list.length+(list.length===1?" event":" events")+'</div>';
+    h+=shown.map(e=>cardHtml(e,false)).join("");
+    if(!showAll&&list.length>limitPerDay)h+='<button class="showall" type="button" data-showall="'+date+'">Show all '+list.length+' events</button>';
+    return h+"</div>";
+  }).join("");
+}
+function matches(e){
+  if(state.day&&e.date!==state.day)return false;
+  if(state.city&&e.city!==state.city)return false;
+  if(state.q){const hay=(e.title+" "+e.venue+" "+e.city+" "+e.category+" "+(e.description||"")).toLowerCase();
+    if(!state.q.toLowerCase().split(/\s+/).every(w=>hay.includes(w)))return false;}
+  for(const b of state.big){
+    if(b==="kids"&&!isKids(e))return false;
+    if(b==="date-night"&&!((e.tags||[]).includes("date-night")||["Music","Arts & Theater","Food & Drink","Nightlife"].includes(e.category)))return false;
+    if(b==="free"&&!isFree(e))return false;
+    if(b==="outdoors"&&!((e.tags||[]).includes("outdoor")||e.category==="Outdoors & Nature"))return false;
+    if(b==="sensory"&&!(e.tags||[]).includes("sensory"))return false;
+  }
+  if(state.ages.size){const ages=e.ages||[]; if(!ages.some(a=>state.ages.has(a)||a==="all-ages"))return false;}
+  for(const c of state.chips){
+    if(c==="music"&&!(e.category==="Music"||(e.tags||[]).includes("live-music")))return false;
+    if(c==="food"&&e.category!=="Food & Drink")return false;
+    if(c==="fitness"&&e.category!=="Sports & Fitness")return false;
+    if(c==="networking"&&e.category!=="Networking & Business")return false;
+  }
+  return true;
+}
+function renderEvents(){
+  const list=mainEvents.filter(matches);
+  $("#event-list").innerHTML=groupHtml(list,12);
+}
+function renderPicks(){
+  const picks=(DATA.picks||[]).map(p=>byId[p.id]).filter(Boolean);
+  $("#picks-rail").innerHTML=picks.length?picks.map(e=>
+    '<button class="pick" type="button" data-pick="'+esc(e.id)+'"><div class="when">'+esc(fmtShort(e.date))+' &middot; '+esc(e.time||"")+'</div>'
+    +'<h3>'+esc(e.title)+'</h3><div class="where">'+esc(e.venue)+' &middot; '+esc(e.city)+'</div>'
+    +'<div class="line">'+esc(pickLine[e.id]||"")+'</div><div class="price">'+esc(e.price||"")+'</div></button>').join("")
+    :'<div class="empty">Picks are on the way.</div>';
+}
+function renderDaystrip(weather){
+  const counts={}; mainEvents.forEach(e=>counts[e.date]=(counts[e.date]||0)+1);
+  let h=""; const start=parseDate(todayStr());
+  for(let i=0;i<21;i++){const d=new Date(start); d.setDate(d.getDate()+i);
+    const s=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+    const temp=weather&&weather[s]!=null?weather[s]+"&deg; high":"";
+    h+='<button class="day'+(state.day===s?" on":"")+'" type="button" data-day="'+s+'"><div class="dow">'
+      +d.toLocaleDateString("en-US",{weekday:"short"})+'</div><div class="num">'+d.getDate()+'</div>'
+      +'<div class="meta">'+(counts[s]||0)+' events'+(temp?"<br>"+temp:"")+'</div></button>';}
+  $("#daystrip").innerHTML=h;
+}
+async function loadWeather(){
+  try{
+    const pts=await (await fetch("https://api.weather.gov/points/29.4241,-98.4936")).json();
+    const fc=await (await fetch(pts.properties.forecast)).json();
+    const highs={};
+    fc.properties.periods.forEach(p=>{if(p.isDaytime){const s=p.startTime.slice(0,10); highs[s]=p.temperature}});
+    renderDaystrip(highs);
+  }catch(err){/* weather is a nice extra; counts already show */}
+}
+const BIG=[["kids","Kids and family"],["date-night","Date night"],["free","Free"],["outdoors","Outdoors"],["sensory","Sensory-friendly"]];
+const AGES=[["babies-toddlers","Babies and toddlers"],["kids-4-10","Kids 4 to 10"],["tweens-teens","Tweens and teens"]];
+const SMALL=[["music","Live music"],["food","Food and drink"],["fitness","Fitness"],["networking","Networking"]];
+function renderFilters(){
+  $("#big-filters").innerHTML=BIG.map(([k,label])=>'<button class="chip'+(state.big.has(k)?" on":"")+'" type="button" data-big="'+k+'">'+label+'</button>').join("");
+  $("#age-chips").innerHTML=AGES.map(([k,label])=>'<button class="chip small'+(state.ages.has(k)?" on":"")+'" type="button" data-age="'+k+'">'+label+'</button>').join("");
+  $("#age-chips").classList.toggle("show",state.big.has("kids"));
+  $("#roots-note").classList.toggle("show",state.big.has("sensory"));
+  const cities=["San Antonio","Boerne","New Braunfels"].map(c=>
+    '<button class="chip small'+(state.city===c?" on":"")+'" type="button" data-city="'+c+'">'+c+'</button>').join("");
+  $("#small-filters").innerHTML=SMALL.map(([k,label])=>'<button class="chip small'+(state.chips.has(k)?" on":"")+'" type="button" data-chip="'+k+'">'+label+'</button>').join("")+cities;
+}
+const TABS=[["events","Events",'<rect x="4" y="6" width="16" height="14" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/>'],
+["calendar","Calendar",'<rect x="4" y="6" width="16" height="14" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M8 14h.5M12 14h.5M16 14h.5M8 17h.5M12 17h.5"/>'],
+["music","Live music",ICONS.Music],
+["plans","My Plans",'<path d="M12 20s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/>'],
+["more","More",'<circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/>']];
+let currentView="events", lastView="events";
+function showView(name){
+  if(name!=="venue")lastView=name;
+  currentView=name;
+  $$(".view").forEach(v=>v.classList.toggle("on",v.id==="view-"+name));
+  $$("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.tab===name));
+  window.scrollTo({top:0,behavior:"smooth"});
+  if(name==="plans")renderPlans();
+  if(name==="music")renderMusic();
+  if(name==="calendar")renderCalendar();
+}
+function renderTabs(){
+  $("#tabs").innerHTML=TABS.map(([k,label,path])=>'<button type="button" data-tab="'+k+'"'+(k==="events"?' class="on"':"")
+    +'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+path+'</svg>'+label+'</button>').join("");
+}
+let calCursor=null;
+function renderCalendar(){
+  const counts={}; mainEvents.forEach(e=>counts[e.date]=(counts[e.date]||0)+1);
+  const max=Math.max(1,...Object.values(counts));
+  if(!calCursor){const d=parseDate(todayStr()); calCursor=new Date(d.getFullYear(),d.getMonth(),1);}
+  const y=calCursor.getFullYear(), m=calCursor.getMonth();
+  $("#cal-title").textContent=calCursor.toLocaleDateString("en-US",{month:"long",year:"numeric"});
+  let h=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].map(d=>'<div class="dow">'+d+'</div>').join("");
+  const first=new Date(y,m,1).getDay(), days=new Date(y,m+1,0).getDate();
+  for(let i=0;i<first;i++)h+='<div class="cal-cell blank"></div>';
+  for(let day=1;day<=days;day++){
+    const s=y+"-"+String(m+1).padStart(2,"0")+"-"+String(day).padStart(2,"0");
+    const n=counts[s]||0;
+    const cls=n>=max*0.75&&n>0?" busiest":n>=max*0.4&&n>0?" busy":"";
+    h+='<button class="cal-cell'+cls+'" type="button" data-calday="'+s+'">'+day+'<span class="n">'+(n?n+" events":"")+'</span></button>';
+  }
+  $("#cal-grid").innerHTML=h;
+}
+function renderMusic(){
+  const list=mainEvents.filter(e=>e.category==="Music"||(e.tags||[]).includes("live-music"));
+  $("#music-list").innerHTML=groupHtml(list,0);
+}
+function renderPlans(){
+  const list=mainEvents.filter(e=>saved.has(e.id));
+  $("#plans-list").innerHTML=list.length?groupHtml(list,0)
+    :'<div class="empty">Nothing saved yet. Tap the heart on any event and it will wait for you here.</div>';
+  const fv=[...followed].filter(v=>venueCounts[v]);
+  $("#followed-wrap").innerHTML=fv.length?'<h2 class="display" style="font-size:1.3rem;margin:24px 0 10px">Venues you follow</h2>'
+    +fv.map(v=>'<button class="venue-row" type="button" data-venue="'+esc(v)+'"><span>'+esc(v)+'</span><span class="n">'+venueCounts[v]+' events</span></button>').join(""):"";
+}
+function openVenue(name){
+  const list=mainEvents.filter(e=>e.venue===name).sort((a,b)=>a.date.localeCompare(b.date));
+  if(!list.length)return;
+  $("#venue-name").textContent=name;
+  $("#venue-meta").textContent=list[0].city+(list[0].address?" · "+list[0].address:"")+" · "+list.length+" upcoming events";
+  const btn=$("#venue-follow");
+  btn.textContent=followed.has(name)?"Following. Tap to unfollow":"Follow this venue";
+  btn.onclick=()=>{
+    if(followed.has(name)){followed.delete(name);toast("Unfollowed "+name+".");}
+    else{followed.add(name);toast("Following "+name+". See it in My Plans.");}
+    localStorage.setItem("tps-venues",JSON.stringify([...followed]));
+    openVenue(name);
+  };
+  $("#venue-events").innerHTML=groupHtml(list,0);
+  showView("venue");
+}
+function sectionList(section,el){
+  const list=allEvents.filter(e=>e.section===section);
+  $(el).innerHTML=list.length?list.slice(0,30).map(e=>cardHtml(e,true)).join("")
+    :'<div class="empty">Nothing here this week. Check back after the next refresh.</div>';
+}
+function renderMore(){
+  const openings=DATA.openings||[];
+  $("#openings-list").innerHTML=openings.length?openings.map(o=>
+    '<div class="list-card"><h3>'+esc(o.name)+'</h3><p>'+esc(o.what||"")+'</p><p>'+esc(o.city||"")
+    +(o.opened?" · Opened "+esc(o.opened):"")+'</p>'
+    +(o.url?'<p><a href="'+esc(o.url)+'" target="_blank" rel="noopener">Read more</a></p>':"")+'</div>').join("")
+    :'<div class="empty">No new openings to report this week.</div>';
+  sectionList("bar_weekly","#bar-list");
+  sectionList("library","#library-list");
+  sectionList("civic","#civic-list");
+  const venues=Object.keys(venueCounts).sort((a,b)=>a.localeCompare(b));
+  $("#venues-list").innerHTML=venues.map(v=>'<button class="venue-row" type="button" data-venue="'+esc(v)+'"><span>'+esc(v)+'</span><span class="n">'+venueCounts[v]+(venueCounts[v]===1?" event":" events")+'</span></button>').join("");
+}
+function shareEvent(e){
+  const url=location.origin+location.pathname+"#e-"+e.id;
+  const text=e.title+"\n"+fmtDay(e.date)+(e.time?" at "+e.time:"")+"\n"+e.venue+", "+e.city
+    +(e.price?"\n"+e.price:"")+"\nFound on The Property Social by Latoya Wheaten: "+url;
+  if(navigator.share){navigator.share({title:e.title,text:text,url:url}).catch(()=>{})}
+  else if(navigator.clipboard){navigator.clipboard.writeText(text).then(()=>toast("Copied. Paste it anywhere."))}
+}
+function openEvent(id){
+  const e=byId[id]; if(!e)return;
+  state.day=""; state.q=""; $("#search").value="";
+  state.big.clear(); state.ages.clear(); state.chips.clear(); state.city="";
+  state.showAll.add(e.date);
+  renderFilters(); renderDaystrip(); renderEvents(); showView("events");
+  setTimeout(()=>{const card=document.getElementById("e-"+id);
+    if(card){card.classList.add("open"); card.scrollIntoView({behavior:"smooth",block:"center"});}},80);
+}
+document.addEventListener("click",ev=>{
+  const heart=ev.target.closest("[data-heart]");
+  if(heart){ev.stopPropagation(); const id=heart.dataset.heart;
+    if(saved.has(id)){saved.delete(id);toast("Removed from My Plans.");}
+    else{saved.add(id);toast("Saved. See you there.");}
+    localStorage.setItem("tps-plans",JSON.stringify([...saved]));
+    $$('[data-heart="'+CSS.escape(id)+'"]').forEach(b=>b.classList.toggle("saved",saved.has(id)));
+    if(currentView==="plans")renderPlans();
+    return;}
+  const share=ev.target.closest("[data-share]");
+  if(share){ev.stopPropagation(); shareEvent(byId[share.dataset.share]); return;}
+  const venue=ev.target.closest("[data-venue]");
+  if(venue){ev.stopPropagation(); openVenue(venue.dataset.venue); return;}
+  const pick=ev.target.closest("[data-pick]");
+  if(pick){openEvent(pick.dataset.pick); return;}
+  const showall=ev.target.closest("[data-showall]");
+  if(showall){state.showAll.add(showall.dataset.showall); renderEvents(); return;}
+  const day=ev.target.closest("[data-day]");
+  if(day){state.day=state.day===day.dataset.day?"":day.dataset.day; renderDaystrip(); renderEvents(); return;}
+  const calday=ev.target.closest("[data-calday]");
+  if(calday){state.day=calday.dataset.calday; renderDaystrip(); renderEvents(); showView("events"); return;}
+  const big=ev.target.closest("[data-big]");
+  if(big){const k=big.dataset.big; state.big.has(k)?state.big.delete(k):state.big.add(k);
+    if(k==="kids"&&!state.big.has("kids"))state.ages.clear();
+    renderFilters(); renderEvents(); return;}
+  const age=ev.target.closest("[data-age]");
+  if(age){const k=age.dataset.age; state.ages.has(k)?state.ages.delete(k):state.ages.add(k);
+    renderFilters(); renderEvents(); return;}
+  const chip=ev.target.closest("[data-chip]");
+  if(chip){const k=chip.dataset.chip; state.chips.has(k)?state.chips.delete(k):state.chips.add(k);
+    renderFilters(); renderEvents(); return;}
+  const city=ev.target.closest("[data-city]");
+  if(city){state.city=state.city===city.dataset.city?"":city.dataset.city;
+    renderFilters(); renderEvents(); return;}
+  const tab=ev.target.closest("[data-tab]");
+  if(tab){showView(tab.dataset.tab); return;}
+  const card=ev.target.closest(".card");
+  if(card&&!ev.target.closest("a")&&!ev.target.closest(".details"))card.classList.toggle("open");
+});
+$("#search").addEventListener("input",e=>{state.q=e.target.value.trim(); renderEvents();});
+$("#cal-prev").addEventListener("click",()=>{calCursor.setMonth(calCursor.getMonth()-1); renderCalendar();});
+$("#cal-next").addEventListener("click",()=>{calCursor.setMonth(calCursor.getMonth()+1); renderCalendar();});
+$("#venue-back").addEventListener("click",()=>showView(lastView==="venue"?"events":lastView));
+$("#share-app").addEventListener("click",()=>{
+  const url=location.origin+location.pathname;
+  const text="The Property Social: every event worth leaving the house for in San Antonio, Boerne and New Braunfels, picked by Latoya Wheaten. "+url;
+  if(navigator.share)navigator.share({title:"The Property Social",text:text,url:url}).catch(()=>{});
+  else if(navigator.clipboard)navigator.clipboard.writeText(text).then(()=>toast("Copied. Paste it anywhere."));
+});
+$("#add-form").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const body="Event: "+$("#af-title").value+"\nWhen: "+$("#af-when").value+"\nWhere: "+$("#af-where").value
+    +"\nLink: "+$("#af-link").value+"\nNotes: "+$("#af-note").value;
+  const codes=DATA.codes||{};
+  if(codes.formspree){
+    try{await fetch(codes.formspree,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
+      body:JSON.stringify({event:$("#af-title").value,when:$("#af-when").value,where:$("#af-where").value,link:$("#af-link").value,notes:$("#af-note").value})});
+      toast("Sent. Thank you."); e.target.reset();}
+    catch(err){toast("That did not send. Try texting Latoya instead.");}
+  }else{
+    location.href="sms:+17266105064?&body="+encodeURIComponent("Hi Latoya, add my event to The Property Social:\n"+body);
+  }
+});
+$("#email-form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const codes=DATA.codes||{}; const email=$("#ef-email").value;
+  if(codes.mailerliteAccount&&codes.mailerliteForm){
+    const f=document.createElement("form"); f.method="post"; f.target="_blank";
+    f.action="https://assets.mailerlite.com/jsonp/"+codes.mailerliteAccount+"/forms/"+codes.mailerliteForm+"/subscribe";
+    f.innerHTML='<input type="hidden" name="fields[email]" value="'+esc(email)+'">';
+    document.body.appendChild(f); f.submit(); toast("Almost there. Check your email to confirm.");
+  }else{
+    location.href="mailto:L.Wheaten@KW.com?subject="+encodeURIComponent("Weekend email signup")
+      +"&body="+encodeURIComponent("Hi Latoya, sign me up for The Property Social weekend email: "+email);
+  }
+});
+function loadOptionalCodes(){
+  const codes=DATA.codes||{};
+  if(codes.goatcounter){
+    const s=document.createElement("script"); s.async=true;
+    s.src="//gc.zgo.at/count.js"; s.dataset.goatcounter="https://"+codes.goatcounter+".goatcounter.com/count";
+    document.body.appendChild(s);
+  }
+  if(codes.onesignal){
+    const s=document.createElement("script"); s.defer=true;
+    s.src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
+    s.onload=()=>{window.OneSignalDeferred=window.OneSignalDeferred||[];
+      OneSignalDeferred.push(async OneSignal=>{await OneSignal.init({appId:codes.onesignal});});};
+    document.head.appendChild(s);
+  }
+}
+function init(){
+  const free=mainEvents.filter(isFree).length, kids=mainEvents.filter(isKids).length;
+  $("#hero-count").textContent=mainEvents.length.toLocaleString()+" events this month, "+free.toLocaleString()+" free, "+kids.toLocaleString()+" for kids.";
+  $("#tip-text").textContent=DATA.tip||"Check Latoya's Picks below, then save your favorites with the heart.";
+  $("#updated-line").textContent=DATA.updated?("Last updated "+fmtDay(DATA.updated)+"."):"";
+  renderTabs(); renderPicks(); renderDaystrip(); renderFilters(); renderEvents(); renderMore(); loadOptionalCodes(); loadWeather();
+  const standalone=window.matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+  if(!standalone&&/iPhone|Android/i.test(navigator.userAgent)&&!localStorage.getItem("tps-install-dismissed"))
+    $("#install-tip").classList.add("show");
+  $("#install-dismiss").addEventListener("click",()=>{
+    localStorage.setItem("tps-install-dismissed","1"); $("#install-tip").classList.remove("show");});
+  if(location.hash.startsWith("#e-"))openEvent(location.hash.slice(3));
+  if("serviceWorker" in navigator&&location.protocol.startsWith("http"))
+    navigator.serviceWorker.register("sw.js").catch(()=>{});
+}
+init();
+</script>
+</body>
+</html>

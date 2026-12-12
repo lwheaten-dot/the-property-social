@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#5c1023"/>
+<rect x="72" y="90" width="368" height="350" rx="42" fill="#faf5ec"/>
+<path d="M72 132a42 42 0 0 1 42-42h284a42 42 0 0 1 42 42v52H72z" fill="#c9a24b"/>
+<rect x="140" y="36" width="28" height="88" rx="14" fill="#e8d5a8"/>
+<rect x="344" y="36" width="28" height="88" rx="14" fill="#e8d5a8"/>
+<text x="256" y="368" font-family="Georgia,serif" font-size="170" font-weight="bold" fill="#6b1229" text-anchor="middle">PS</text>
+</svg>
