@@ -14,14 +14,38 @@
   {
     "source": "Boerne Love",
     "city": "Boerne",
-    "status": "worked",
-    "tip": "Squarespace style list read in full through Jan 11; filter out San Antonio, Leon Springs, Kerrville and Fair Oaks listings mixed into the Boerne feed."
+    "status": "partial",
+    "tip": "Family Friendly list read through January 12 and beyond. The unfiltered list open failed with a 429 and was not retried, so non family listings may be missed. Filter out San Antonio, Leon Springs, Kerrville and Fair Oaks. Watch the wrong January 11 Paws and Paths date."
+  },
+  {
+    "source": "Boerne Love new development roundup Nov. 12",
+    "city": "Boerne",
+    "status": "partial",
+    "tip": "Los Jimadores, McAlister's, Fork to Fit, Dicicco's and Elevate Bistro have no confirmed opening date, excluded from openings."
   },
   {
     "source": "Boerne Star calendar of events",
     "city": "Boerne",
     "status": "worked",
-    "tip": "Published Dec 10, 2026. Confirmed Dec 12 workshops and prayer group, Dec 13 concert band and church open house, Miracle on 34th Street Dec 16 to 20, cave concert Dec 19, Christmas in the City Dec 24 and cocktail workshop"
+    "tip": "Published December 10, 2026. Supplied the Dobbs ugly sweater night, Christine Crowley reception, Kronkosky winter solstice activity and Comfort Baptist Christmas Eve service. Range wording for Miracle on 34th Street can mislead on December 16."
+  },
+  {
+    "source": "Breweries and bars weekly nights",
+    "city": "Boerne",
+    "status": "partial",
+    "tip": "Wednesday set confirmed on opened December 23 and 30 day pages: Boots Bottles and Business, Smoky Justice ladies night, Wildcard Wednesdays, Sauced trivia, Beer Run Club and Drink Texas karaoke. Generic patio live music was only added for opened day pages and named acts, not expanded for every date."
+  },
+  {
+    "source": "Cibolo Nature Center and Herff Farm",
+    "city": "Boerne",
+    "status": "partial",
+    "tip": "Official page lists the Saturday market 9 AM to 1 PM but closure dates look off by one day. No Herff market added December 19 to January 9. Boerne Love shows it resuming January 16."
+  },
+  {
+    "source": "City of Boerne",
+    "city": "Boerne",
+    "status": "partial",
+    "tip": "City Council page confirms second and fourth Tuesday 6 PM meetings at 447 N. Main Street, giving the January 12 civic record. The fetched city calendar copy was stale from September 2026 and not usable."
   },
   {
     "source": "City of Boerne City Council official page",
@@ -30,16 +54,40 @@
     "tip": "Official page states 6 p.m. second and fourth Tuesday at 447 N Main Street. Only Dec 22 falls in window, confirm holiday schedule."
   },
   {
+    "source": "Cooper's Kingdom winter break guide",
+    "city": "Boerne",
+    "status": "worked",
+    "tip": "Opened guide confirmed winter break camp dates and prices for Crossfire, The Little Gym, brick building, D-BAT, pottery and Vista Swim. It warns details can change, so camp records say confirm with the organizer where the guide does."
+  },
+  {
+    "source": "Farmers markets",
+    "city": "Boerne",
+    "status": "worked",
+    "tip": "Boerne Farmers Market Tuesdays December 29, January 5 and January 12 confirmed on opened pages. Herff Farm market closure dates remain uncertain."
+  },
+  {
     "source": "Greater Boerne Chamber of Commerce",
     "city": "Boerne",
-    "status": "failed",
-    "tip": "Chamber calendar and ribbon cuttings were only seen in search snippets and recurring listings were wrong around Herff Farm holiday closures, so no chamber civic records were included."
+    "status": "partial",
+    "tip": "Official detail page confirmed Coffee with Kylee on December 16. The annual awards gala is January 23, outside the window. Other chamber items were search snippet only and were not included."
+  },
+  {
+    "source": "Kendall County livestock show",
+    "city": "Boerne",
+    "status": "partial",
+    "tip": "January 3 to 9 dates confirmed on an opened feed store livestock show list and public exhibiting confirmed on the youth agriculture center page. The official association homepage had no dates, and daily schedule and admission were not found."
   },
   {
     "source": "ParkActivity Boerne Library Events",
     "city": "Boerne",
     "status": "worked",
     "tip": "Opened page listed dated Patrick Heath programs through early January. Skipped closures and internal meetings."
+  },
+  {
+    "source": "Patrick Heath Public Library via Boerne Life and Boerne Love",
+    "city": "Boerne",
+    "status": "partial",
+    "tip": "Official library calendar was not opened. Tech Time and Memory Lab schedules conflict across listings, so only dated structured occurrences from opened pages were added. Library closed December 24, 25 and January 1."
   },
   {
     "source": "Patrick Heath Public Library via Boerne Love",
@@ -54,6 +102,24 @@
     "tip": "Hanukkah Dec 18, Night Tree Dec 22, Bubbletime and Rising Readers sampled."
   },
   {
+    "source": "Sensory friendly and culture explicit search",
+    "city": "Boerne",
+    "status": "failed",
+    "tip": "No Boerne event in the window explicitly billed as sensory friendly or centering Black culture was found on opened pages, so no sensory or culture tags were added. Jazz, R&B and Zydeco listings were not tagged on genre alone."
+  },
+  {
+    "source": "TPWD Guadalupe River and Kronkosky",
+    "city": "Boerne",
+    "status": "partial",
+    "tip": "Park events page showed dates and times but many titles were stripped in text fetch. It confirms two January 10 morning events and the January 11 evening park closure for a public deer hunt."
+  },
+  {
+    "source": "Texas Wine Lover Hill & Bach Cellars",
+    "city": "Boerne",
+    "status": "worked",
+    "tip": "Soft opening Nov. 27 at 265 N Main St confirmed on opened page."
+  },
+  {
     "source": "Texas Wine Lover Hill and Bach Cellars",
     "city": "Boerne",
     "status": "worked",
@@ -63,13 +129,49 @@
     "source": "The Boerne Life",
     "city": "Boerne",
     "status": "worked",
-    "tip": "Tribe calendar day pages give structured times and addresses; useful for Jan 9-10, Cowboy Christmas, Singing Water and Guadalupe River State Park. Comfort and Spring Branch events recorded under Boerne with actual town i"
+    "tip": "Day pages give structured dates, times and addresses and were the main source for December 13, 20, 23, 26, 27, 30, 31, January 2, 9 and 12, plus week pages for December 28 and January 4. Week pages truncate. Some ZIP codes and end times are wrong, and recurring generic live music may be auto listed on holidays."
+  },
+  {
+    "source": "The Boerne Life Jan. 12 day page",
+    "city": "Boerne",
+    "status": "worked",
+    "tip": "Five Jan. 12 events with times and addresses. Search snippet said no Boerne Life events Jan. 11, week page open hit rate limit and was not retried."
+  },
+  {
+    "source": "The Boerne Life day pages Jan 9 and Jan 12",
+    "city": "Boerne",
+    "status": "worked",
+    "tip": "Day pages give structured times and addresses. Jan 12 confirms Boerne Farmers Market and its every Tuesday schedule, covering Dec 29 and Jan 5."
+  },
+  {
+    "source": "The Boerne Life week of Jan 11, 2027",
+    "city": "Boerne",
+    "status": "worked",
+    "tip": "No Boerne events Jan 11. Jan 12 has Touch Grass Tuesday for teens at Patrick Heath."
+  },
+  {
+    "source": "The Cibolo our places page",
+    "city": "Boerne",
+    "status": "partial",
+    "tip": "Herff Farm Saturday market closure dates on the official page fall on Sundays in 2026 to 2027 and look stale. Cross check with Boerne Love, which next lists the market Jan 16."
   },
   {
     "source": "The Circuit List things to do Boerne guide",
     "city": "Boerne",
     "status": "worked",
     "tip": "Opened page lists Tuesday trivia, Wednesday Singo bingo, Thursday karaoke, and Jan 6 open mic with addresses."
+  },
+  {
+    "source": "Theaters: Boerne Community Theatre and Cave Without a Name",
+    "city": "Boerne",
+    "status": "partial",
+    "tip": "Miracle on 34th Street dates already listed and confirmed with no December 16 show. Next theatre and cave concerts start January 16, outside the window."
+  },
+  {
+    "source": "Boerne and New Braunfels arts",
+    "city": "Boerne and New Braunfels",
+    "status": "partial",
+    "tip": "No new Boerne or New Braunfels arts or Black culture event found beyond existing Miracle on 34th Street, Chestnuts Roasted and Ballet Texas Nutcracker. Boerne Jan 12 listings were library programs, left to library slice."
   },
   {
     "source": "Boerne Chamber and San Antonio Hispanic Chamber",
@@ -90,6 +192,24 @@
     "tip": "Search results showed Peter Billingsley Dec 12 and Ballet Texas Nutcracker Dec 17 to 20, but the official page open failed with a rate limit and was not retried, so no Brauntex dates were recorded under the opened-page r"
   },
   {
+    "source": "Brauntex Theatre events list",
+    "city": "New Braunfels",
+    "status": "worked",
+    "tip": "Opened official list: Nutcracker Dec 17 to 20, then nothing until Hope on the Big Screen Jan 15. No Jan 1 to 12 shows."
+  },
+  {
+    "source": "Cibolo, Converse and Universal City",
+    "city": "New Braunfels",
+    "status": "failed",
+    "tip": "No in-window public events confirmed on opened pages. Main holiday events were before Dec 13, and a Converse business workshop fell on Jan 13, outside the window."
+  },
+  {
+    "source": "Circle Arts Theatre",
+    "city": "New Braunfels",
+    "status": "partial",
+    "tip": "Search results showed Chestnuts Roasted ending Dec 13 and the 2027 season starting Feb 5 with Come From Away. No January show found, official page not opened."
+  },
+  {
     "source": "Circle Arts Theatre via North San Antonio Local",
     "city": "New Braunfels",
     "status": "partial",
@@ -108,10 +228,22 @@
     "tip": "Confirmed Santa's Holiday Garden on Dec 12 and Fischer Park Star Party on Jan 8, but the opened page gave no times or addresses."
   },
   {
+    "source": "City of New Braunfels parks and civic",
+    "city": "New Braunfels",
+    "status": "partial",
+    "tip": "Wednesday Birdwatching and Westside Winter Sports Camp came from TownWild. City council and parks calendars were not opened, so no civic records were added. Search suggested council meets 2nd, 3rd and 4th Mondays, unconfirmed on an opened page."
+  },
+  {
+    "source": "Faust Hotel",
+    "city": "New Braunfels",
+    "status": "failed",
+    "tip": "Search showed a Faust New Year's Eve 1929 Soiree and Dinner on Dec 31 and Brunch with Santa Dec 19, but the OpenTable page open failed with a rate limit, so the NYE event was not added under the opened-page rule."
+  },
+  {
     "source": "Greater New Braunfels Chamber growthzoneapp calendar",
     "city": "New Braunfels",
     "status": "worked",
-    "tip": "Ribbon cutting Dec 15, Women's Business Alliance Dec 17, Hispanic Business Alliance Dec 18 and Transportation Committee Jan 7 confirmed. Winter Visitor Reception is Jan 12, outside window. Locations not shown on list vie"
+    "tip": "Opened calendar confirmed Winter Visitor Reception on Jan 12, 2027 at McKenna Event Center, plus the already listed December and Jan 7 events."
   },
   {
     "source": "Gruene Hall",
@@ -120,16 +252,40 @@
     "tip": "WordPress Tribe month page for Jan 2027 also shows Dec 27-31 with prices; Dec 12-26 ticketed shows need the December month page, which hit a 429 on open. Official Tribe month calendars for December and January confirm free daytime sets and ticketed nights with prices; no Gruene Market Days fell insi"
   },
   {
+    "source": "Gruene Hall official December month and event pages",
+    "city": "New Braunfels",
+    "status": "partial",
+    "tip": "December month page and Weston Ripps and Swing Dance event pages opened. No January month list was opened, so Jan 4 to 12 daytime Gruene sets are a gap except Jan 10."
+  },
+  {
     "source": "Gruene Historic District",
     "city": "New Braunfels",
     "status": "worked",
     "tip": "Tribe list confirmed Jingle Bell Run, Cowboy Kringle photos and Come and Taste It; Sunday Kringle hours conflict across listings."
   },
   {
-    "source": "McKenna Children's Museum",
+    "source": "Gruene Historic District holidays page",
     "city": "New Braunfels",
     "status": "failed",
-    "tip": "December family programs appeared in aggregator snippets only; official calendar was not opened in this run."
+    "tip": "Page open failed with a rate limit. Ice rink range and Market Days January status seen in search only, not added. Search said no Gruene Market Days in January."
+  },
+  {
+    "source": "Krause's Cafe events list",
+    "city": "New Braunfels",
+    "status": "worked",
+    "tip": "Opened list gives dated December shows with times. No January shows were listed yet, and it conflicts with Visit NB on Dec 18 evening."
+  },
+  {
+    "source": "McKenna Children's Museum",
+    "city": "New Braunfels",
+    "status": "partial",
+    "tip": "December programs came from the opened TownWild list. The museum's own calendar was not opened, so January programs are a gap."
+  },
+  {
+    "source": "McKenna Children's Museum official site",
+    "city": "New Braunfels",
+    "status": "failed",
+    "tip": "Official calendar still not opened. McKenna dates came from TownWild instead."
   },
   {
     "source": "McKenna Children's Museum via Rally Takes the Train",
@@ -138,10 +294,22 @@
     "tip": "Breakfast with Santa Dec 19; January spelling bee Jan 29 outside window."
   },
   {
+    "source": "New Braunfels Farmers Market",
+    "city": "New Braunfels",
+    "status": "failed",
+    "tip": "Official market page open failed with a rate limit. Saturday 9am to 1pm year-round seen in search only, Dec 26 occurrence not added."
+  },
+  {
     "source": "New Braunfels Public Library",
     "city": "New Braunfels",
     "status": "failed",
     "tip": "Many LibCal programs appeared in search snippets only and were not opened, so they were excluded rather than risk unconfirmed dates; Sensory Playtime was Dec 10, before the window."
+  },
+  {
+    "source": "New Braunfels Public Library LibCal",
+    "city": "New Braunfels",
+    "status": "failed",
+    "tip": "Opened calendar returned almost no text. Sensory Playtime Jan 7 and Family Storytime Jan 2 and 9 were search-snippet only, so not added."
   },
   {
     "source": "New Braunfels Public Library via Find Little Outings / Family Weekend Guide",
@@ -153,7 +321,25 @@
     "source": "ParkActivity New Braunfels Library Events",
     "city": "New Braunfels",
     "status": "partial",
-    "tip": "Opened page showed Dec 12 to 17 in fetched portion. Included only dated listings seen there. Official LibCal was not opened successfully this run."
+    "tip": "Opened page only showed Dec 13 to 20 in fetched text. Official LibCal calendar opened nearly empty, so late December and January library dates were not confirmed."
+  },
+  {
+    "source": "ParkActivity Schertz Library",
+    "city": "New Braunfels",
+    "status": "worked",
+    "tip": "Jan. 12 Mahjong and Quilt Bee confirmed. Jan. 11 Tech Help is for Senior Center members, excluded as members focused."
+  },
+  {
+    "source": "ParkActivity Schertz Library Events",
+    "city": "New Braunfels",
+    "status": "worked",
+    "tip": "Opened page lists dated Schertz library programs through Jan 12 and beyond. Folded into New Braunfels with Schertz in the address."
+  },
+  {
+    "source": "RunSignup Time Travel and Bigfoot Classic",
+    "city": "New Braunfels",
+    "status": "worked",
+    "tip": "Both Jan 10 races were missing. Time Travel is at Fischer Park in New Braunfels. Bigfoot is in Universal City, folded into New Braunfels."
   },
   {
     "source": "Schertz, Converse and Universal City",
@@ -174,10 +360,40 @@
     "tip": "Browser open returned 429 rate limit and was not repeated. No New Braunfels bar weekly records included because dates were not confirmed on an opened page."
   },
   {
+    "source": "The Circuit List New Braunfels trivia",
+    "city": "New Braunfels",
+    "status": "worked",
+    "tip": "Opened guide lists weekly trivia by weekday with venue addresses. The Courthouse had three duplicate Wednesday listings, kept one. Dec 24 and 31 occurrences skipped for holidays."
+  },
+  {
+    "source": "The New Braunfels Life Freiheit trivia",
+    "city": "New Braunfels",
+    "status": "worked",
+    "tip": "Weekly Tuesday trivia Jan. 12 at 6:30 PM confirmed. No Jan. 11 New Braunfels main event confirmed on an opened page."
+  },
+  {
+    "source": "TownWild New Braunfels",
+    "city": "New Braunfels",
+    "status": "worked",
+    "tip": "Opened page lists dated events through Jan 3 across library, McKenna, Gristmill and Gruene. Venue subpages did not show event lists in text fetch."
+  },
+  {
     "source": "Visit New Braunfels",
     "city": "New Braunfels",
     "status": "partial",
     "tip": "List pages confirm dates and times but often omit venue, address and price; December pages repeat and paginate oddly, so detail pages are needed for Krause's, Faust and downtown January events."
+  },
+  {
+    "source": "Visit New Braunfels events page 2",
+    "city": "New Braunfels",
+    "status": "partial",
+    "tip": "Opened page confirmed Dec 13 to 18 listings including Friday Afternoon Club and Gus Miller. Later pages were not opened this run."
+  },
+  {
+    "source": "6am City Community for Life Gala",
+    "city": "San Antonio",
+    "status": "failed",
+    "tip": "Opened page returned title only with no date details, so Dec. 19 gala excluded under opened page rule despite search snippet."
   },
   {
     "source": "Alamo Bowl official / Ticketmaster",
@@ -192,6 +408,12 @@
     "tip": "Explicit sensory-friendly Nutcracker Dec 18; Magik Grinch sensory performance was Dec 5, before window, regular performances listed without sensory tag."
   },
   {
+    "source": "Alamo City Arts dance company page",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Confirms Sensory-Friendly Nutcracker Dec 18, 7 p.m., plus Don Quixote auditions Jan 9."
+  },
+  {
     "source": "Alamo Heights and Leon Valley",
     "city": "San Antonio",
     "status": "failed",
@@ -204,16 +426,46 @@
     "tip": "Events page confirms NCAA volleyball, Alamo Bowl and Jan 9 bowls."
   },
   {
+    "source": "All of SA Hartman Family YMCA",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Jan 12 grand opening at 9:30am, 5026 David Edwards Drive. Good Jan 12 filler for sports and fitness."
+  },
+  {
     "source": "AllEvents",
     "city": "San Antonio",
     "status": "partial",
-    "tip": "Parties December page lists NYE and holiday events with venues; times often missing, marked See event page."
+    "tip": "Parties December page opened; most NYE listings were already in the app. New: Michael Blackson Dec 18 and Omni Holiday River of Lights Dec 13. Times often missing."
+  },
+  {
+    "source": "Antioch Missionary Baptist Church announcements",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Weekly announcements page dated Dec 13 lists Kwanzaa Dec 16, Candlelight Dec 20 and Watch Night Dec 31 with times."
+  },
+  {
+    "source": "Archdiocese of San Antonio events and newsletter",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "Sensory Friendly Mass is Saturday Jan 2 with sensory-friendly liturgy wording, but church and time were not on opened pages."
+  },
+  {
+    "source": "Aztec Theatre via Ticketmaster",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Venue page opened with four in-window shows: Robert Earl Keen Dec 20, Trippie Redd Dec 22, Toadies Dec 29 and Spoon Dec 30. Nothing Jan 1-12."
   },
   {
     "source": "Boerne Kinder Fest / Christmas Market Days",
     "city": "San Antonio",
     "status": "partial",
     "tip": "Search only Dec 11-13, open rate limited, excluded"
+  },
+  {
+    "source": "Breweries and bars live music (Southerleigh, Roadmap, Idle)",
+    "city": "San Antonio",
+    "status": "failed",
+    "tip": "Search showed no dated Southerleigh live music, listed as coming soon and TBA. Idle weekly karaoke and trivia are already tracked. No new dated brewery shows confirmed on an opened page."
   },
   {
     "source": "Breweries/bars/restaurants live music",
@@ -226,6 +478,24 @@
     "city": "San Antonio",
     "status": "worked",
     "tip": "Locals Day and Full STEAM Ahead on Jan 3, 2027 confirmed on opened page. Address was not on that page, so left blank."
+  },
+  {
+    "source": "Briscoe via San Antonio Stock Show and Rodeo",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Brushstrokes and Ballads Jan 8, VIP 6 PM, general admission 7:30 PM at Briscoe."
+  },
+  {
+    "source": "Broadway Tour Phantom",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Jan. 12 at 7:30 PM performance confirmed in opened page event list. No Jan. 11 performance listed."
+  },
+  {
+    "source": "Carver Community Cultural Center gallery and Youth Matinee pages",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Gallery page gives exact exhibition ranges and free weekday hours. Youth Matinee page confirms Capoeira Jan 8, free with reservations. Season shows in window were mostly rentals listed elsewhere."
   },
   {
     "source": "Centro San Antonio (downtown association)",
@@ -246,10 +516,28 @@
     "tip": "Browser opens for council preview pages returned 429 and were not repeated. No San Antonio or New Braunfels civic records included because dates were not confirmed on an opened page."
   },
   {
+    "source": "CultureMap San Antonio Bojangles",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Published Dec. 10, opening Dec. 15 on Far West Side. Street address printed as 11043 FM 47 in crawl, omitted as unclear."
+  },
+  {
     "source": "Do210",
     "city": "San Antonio",
     "status": "partial",
-    "tip": "Festive picks user page and DJ/parties date page gave dated listings; main calendar is JS-heavy in text fetch."
+    "tip": "Homepage text fetch was crawled Dec 7, so it is stale for today but still confirmed dated listings through Jan 10 including A Celtic Christmas Dec 17, Slipknot Night Dec 25, Snowbyrd Dec 31, PAW Patrol Jan 10 and Cory Morrow Jan 9. Winter Free Week Jan 8-9 at Paper Tiger appeared only in search snippets and was not recorded."
+  },
+  {
+    "source": "Do210 Sensory-Friendly Hours at Zoo Lights",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Opened page confirms Dec 13, 4 to 8 p.m., quiet and headphone zones, sensory bags, included with admission."
+  },
+  {
+    "source": "Do210 sports and fitness date pages",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "College basketball Dec 14 to Jan 8 was missing from the app. Pages were crawled in October, so times should be spot checked on school schedules. Texas State games in San Marcos were excluded as out of area."
   },
   {
     "source": "Dock Line Magazine / City of Helotes",
@@ -258,10 +546,34 @@
     "tip": "Confirmed Helotes Christmas parade Dec 12, 7-8 PM in Old Town Helotes; recorded under San Antonio with Helotes in the address."
   },
   {
+    "source": "DreamWeek San Antonio schedule and event pages",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Main summit is Jan 15-31, outside window. Pre-events in window: Breaking Barriers from Jan 8 and The Quilt Jan 10. MLK March is Jan 18, outside window."
+  },
+  {
+    "source": "DreamWeek schedule",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Only Jan 8 and Jan 10 pre events fall in window. Both explicitly center Black history and African American music, so culture tag is explicit. Main DreamWeek starts Jan 15."
+  },
+  {
     "source": "Eventbrite",
     "city": "San Antonio",
     "status": "partial",
-    "tip": "Individual event pages opened cleanly; go slowly to avoid rate limits. Sensory Friendly Santa Dec 12 confirmed explicit sensory."
+    "tip": "Went slowly: one food-festival list page opened, giving Winofest Dec 19, Taste of Florence Dec 18, Central Market classes Dec 27 and 30, Measured Sips Jan 8 and Alamo Ranch soup taste off Jan 11. Individual NYE pages were not opened to avoid rate limits; NYE details came from the opened RoamRecs guide."
+  },
+  {
+    "source": "Eventbrite Black history and Collards and Kin",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "Collards and Kin Jan 9 opened and confirmed. Eventbrite category pages surfaced Capoeira and The Quilt already covered. AFROFUN Dec 19 and DHA Kwanzaa Dec 19 were snippet only, not included."
+  },
+  {
+    "source": "Eventbrite Cafe and Cuddles Hoppy Holidays",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "FAQ explicitly calls it a sensory-friendly experience and notes stairs-only access. Dates came from Moms Guide SA."
   },
   {
     "source": "Eventbrite Cultivate Behavioral Health",
@@ -276,10 +588,28 @@
     "tip": "Opened roundups gave opened dates for most openings. Vague late October and mid November dates kept as written."
   },
   {
+    "source": "Focus On San Antonio Light Bites Dec. 12",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Latest roundup published Dec. 12, no newer Light Bites found Dec. 13. Confirms most December and late October openings."
+  },
+  {
+    "source": "Focus On San Antonio Light Bites Nov. 20",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Confirms Pan&Coffee Go, Santonia, Terry Black's and Lokal. Pan&Coffee Boerne site at 27503 I-10 W has no announced date, excluded."
+  },
+  {
     "source": "Frost Bank Center (Ticketmaster venue page)",
     "city": "San Antonio",
     "status": "worked",
     "tip": "Venue page lists Spurs, TSO, LOVB and WWE with exact times."
+  },
+  {
+    "source": "Fun 4 Alamo Kids",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "Search surfaced winter break camps and Jan 23 School Discovery Day at the DoSeum, outside window or camp listings not added."
   },
   {
     "source": "Fun 4 Alamo Kids / Moms Guide SA / Kids Out and About",
@@ -309,7 +639,19 @@
     "source": "Jazz, TX",
     "city": "San Antonio",
     "status": "worked",
-    "tip": "tickets.jazztx.com show list gives dated holiday and January shows; set times mostly on individual ticket pages."
+    "tip": "Show list opened in full through Jan 12. New finds: Midnight Set Dec 26 and Jan 9 at $35, Beatles Jan 9, 90s Rock Night Jan 12. Closed Dec 24, 25 and Jan 1. Set times mostly not on the list page."
+  },
+  {
+    "source": "John T. Floore Country Store via Ticketmaster",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "Helotes folded into San Antonio. Opened page confirms only Kolby Cooper Dec 19 in window. Henry Merchant Dec 18 and David Miner Dec 20 were search-snippet only and not recorded."
+  },
+  {
+    "source": "Kwanzaa and MLK searches",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "17th Kwanzaa Market Festival was Dec 5, before window. Antioch Kwanzaa Dec 16 is the confirmed in-window Kwanzaa program. MLK March Jan 18 and most MLK weekend events are after Jan 12."
   },
   {
     "source": "Light Up Landa, Pearl Holiday Night Markets, NB Farmers Holiday Market",
@@ -330,6 +672,18 @@
     "tip": "RunSignup based race table updated Dec 12 2026; closed races excluded"
   },
   {
+    "source": "Majestic Theatre Ticketmaster venue page",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Confirms Phantom Jan 12 7:30 PM and no Jan 11 performance; earlier Majestic dates match existing."
+  },
+  {
+    "source": "Majestic Theatre via Ticketmaster",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Opened list confirms Phantom of the Opera Jan 12 at 7:30 PM, the only new Majestic date in window. It does not show the existing Dec 26-27 Nutcracker dates; see corrections."
+  },
+  {
     "source": "Majestic and Empire Theatres (ATG/Ticketmaster)",
     "city": "San Antonio",
     "status": "partial",
@@ -342,6 +696,12 @@
     "tip": "Search results showed A Christmas Story, Rocky in Concert, Love Actually and Phantom in window, but the official page open failed with a rate limit and was not retried, so no Majestic dates were recorded under the opened"
   },
   {
+    "source": "McNay Art Museum event page sidebar",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "Sidebar dates map in order to Sketch the McNay Dec 16 and Pee-wee film Jan 3; detail pages were rate limited and not retried, so times are See event page."
+  },
+  {
     "source": "McNay Art Museum mcnayart.org/events",
     "city": "San Antonio",
     "status": "failed",
@@ -351,13 +711,49 @@
     "source": "Meetup",
     "city": "San Antonio",
     "status": "partial",
-    "tip": "Find pages list dates and venues without login; many groups are members-oriented, only public-looking meetups kept."
+    "tip": "Find page opened without login; listings were mostly dog, hiking and book groups already covered or members-oriented. No new public music, nightlife or food meetups recorded."
+  },
+  {
+    "source": "Meetup networking",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Working Women mixer Jan. 6 and Stock Market meeting Jan. 11 confirmed on opened pages."
+  },
+  {
+    "source": "Moms Guide SA December 2026 and January 2027 kids pages",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Updated Dec 13. Best single source for Zoo Breakfast with Santa dates, Twig storytimes, SAPL sampled programs Jan 4-12 and Pearl Ice Rink. It shows only 25 of 286 January library programs."
+  },
+  {
+    "source": "Moms Guide SA January 2027",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Jan. 11 LEGO at Mission and Jan. 12 Dreidels at Potranco confirmed. Most January listings are library programs."
+  },
+  {
+    "source": "Morgan's Wonderland",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "Park closed for the season in December. Only the Dec 19 Snowball Run, already listed, was found. No explicit sensory event, so no sensory tag."
   },
   {
     "source": "Morgan's Wonderland via RunSignup",
     "city": "San Antonio",
     "status": "partial",
     "tip": "Snowball 5K/1K Dec 19 confirmed; no explicit sensory event found in window, do not tag sensory for inclusion alone."
+  },
+  {
+    "source": "Musical Bridges Around the World",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "The Quilt Jan 10 page confirms free ticket registration, doors 6:15 PM, African American music billing."
+  },
+  {
+    "source": "NAACP San Antonio, Urban League, Alamo City Black Chamber, Divine Nine chapters",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "No public in-window event confirmed on an opened page. Delta Poinsettia Ball and Soul Santa were Dec 12 and Dec 5, before window. Black Chamber summit and Dream Builders Gala are Jan 23 and Jan 15, after window."
   },
   {
     "source": "Na Mamo namamotx.org/winter-luau",
@@ -372,10 +768,22 @@
     "tip": "Official page confirmed ticket prices and select nights through Dec 23; only Dec 12, 13, 18 and 19 were confirmed with times on opened Visit NB pages, so Dec 20-23 were left out."
   },
   {
+    "source": "Natural Bridge Caverns Christmas page",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Official page lists Dec 5 to 6, Dec 12 to 13 and Dec 18 to 23, with grounds prices and activity hours. Dec 20 to 23 were the missing occurrences."
+  },
+  {
     "source": "North San Antonio Local Christmas Lights 2026",
     "city": "San Antonio",
     "status": "worked",
     "tip": "River Walk, Windcrest, River of Lights, Zoo, Illuminate, Caverns, Light Park, Jones Ranch, Fiesta, ICE, Rock, Houston St market, SeaWorld, Helotes parade"
+  },
+  {
+    "source": "North San Antonio Local and OnesToWatch",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Useful for Carver rental shows not on Carver season page: Its A San Antonio Christmas, City Ballet Nutcracker, Isaiah Cosey, La Pastorela. OnesToWatch page also carried stale Dec 5 Kwanzaa text, ignore that part."
   },
   {
     "source": "Paper Tiger / Aztec Theatre",
@@ -384,10 +792,52 @@
     "tip": "Search results showed dated shows but page opens hit 429; Key Glock Dec 12 kept via AllEvents opened page. Re-check Paper Tiger and Aztec calendars directly."
   },
   {
+    "source": "Paper Tiger via Tickets.com",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Venue page opened cleanly with dated shows Dec 13 to Jan 9 in window. Sleepwalk Dec 16 and a Jan 2 Nemesis show appeared only in search snippets, not on the opened venue page, so they were not recorded."
+  },
+  {
     "source": "Pearl",
     "city": "San Antonio",
     "status": "worked",
     "tip": "Holiday Night Market page lists all four Wednesday dates and hours."
+  },
+  {
+    "source": "Pearl atpearl.com/events pages 1 and 3",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Paginated list gives dated Farmers Market, Ice Rink, Stable Hall and Twig events; page 3 reaches Jan 16. Ice Rink daily, recorded as one range to Jan 12."
+  },
+  {
+    "source": "RoamRecs NYE guide",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Opened guide with 25 dated Dec 31 parties, addresses, times and prices. Added 15 not already listed and flagged Tower of the Americas as sold out. Gruene Hall Pat Green is New Braunfels, left for that slice."
+  },
+  {
+    "source": "SAAACAM special events",
+    "city": "San Antonio",
+    "status": "failed",
+    "tip": "Open hit a 429 rate limit and was not retried. Search showed Green Book tour Dec 12, before window, and Lalah Hathaway Jan 22, after window. Black History River Tour Dec 19 was snippet only, not included."
+  },
+  {
+    "source": "SOLI Chamber Ensemble",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Lab Works Jan. 11 at 7:30 PM, free, at Ruth Taylor Recital Hall confirmed."
+  },
+  {
+    "source": "Sam's Burger Joint via Tickets.com",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Venue page opened with Caroline Hale Dec 17, SKYROCKET Dec 18, Cemetery Gatez Dec 23 and Rachel Laven Jan 7. Cory Morrow Jan 9 came from Do210, not this page."
+  },
+  {
+    "source": "San Antonio Art League + Museum",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "LIGHT / DARK opening reception Jan 10 3 to 5 PM, free."
   },
   {
     "source": "San Antonio Botanical Garden sabgtx.org",
@@ -398,14 +848,20 @@
   {
     "source": "San Antonio Current",
     "city": "San Antonio",
-    "status": "partial",
-    "tip": "Calendar show page returned empty in text fetch; article pages worked, KRTU free concert confirmed."
+    "status": "failed",
+    "tip": "Search showed a live-music column covering Dec 9-12 only, all before or on the window edge and already past. No in-window dates were confirmed on an opened Current page this run."
   },
   {
     "source": "San Antonio Magazine",
     "city": "San Antonio",
+    "status": "partial",
+    "tip": "Dec 10-13 weekend roundup opened; nothing new in window beyond existing Dec 13 listings."
+  },
+  {
+    "source": "San Antonio Museum of Art event pages",
+    "city": "San Antonio",
     "status": "worked",
-    "tip": "Weekend roundup Dec 10-13 gave confirmed dates, times and addresses; events calendar exists for follow-up."
+    "tip": "Detail pages give exact Jan 10 Second Sunday, Slow Down and Jan 12 Etruscans tour times and prices."
   },
   {
     "source": "San Antonio Museum of Art samuseum.org/events",
@@ -432,6 +888,12 @@
     "tip": "Opened print calendar only showed Dec 12 to 15 in fetched text. Included only those dated listings, not later SAPL dates."
   },
   {
+    "source": "San Antonio Public Library and city council",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "Jan 12 Potranco Dreidels program and Young Pegasus Dec 13 workshop seen in search and aggregators only, no official opened page, excluded. No dated council A or B session in window confirmed on an opened official page."
+  },
+  {
     "source": "San Antonio River Authority",
     "city": "San Antonio",
     "status": "worked",
@@ -444,10 +906,22 @@
     "tip": "Artisan Shows page gives exact December ranges and free admission."
   },
   {
+    "source": "San Antonio Things To Do January 2027 kids guide",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Confirms PAW Patrol Live Jan 10, 10 a.m., LEGOLAND Holiday Workshop and SEA LIFE Sea Star Search through Jan 3."
+  },
+  {
     "source": "San Antonio Zoo sazoo.org",
     "city": "San Antonio",
     "status": "worked",
     "tip": "Zoo Lights Nov 14, 2026-Jan 3, 2027 daily expansion; sensory hours Dec 13 via Do210 explicit sensory-friendly."
+  },
+  {
+    "source": "Sports-Reference Incarnate Word men schedule",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Confirms UIW men home dates Dec 19, Dec 21, Jan 4, Jan 9 and Jan 11 at McDermott Center. Tip times are blank there, so three records say see event page."
   },
   {
     "source": "St. Mary's University calendar.stmarytx.edu",
@@ -458,8 +932,20 @@
   {
     "source": "Stable Hall",
     "city": "San Antonio",
-    "status": "partial",
-    "tip": "Official calendar text pairs titles with shifted dates versus image filenames; only Rick Cavender Dec 15 kept, cross-confirmed on Do210. Verify other Stable Hall dates on venue or Tickets.com before use."
+    "status": "worked",
+    "tip": "Official calendar opened with clear dates and door times Dec 18 to Jan 10, fixing last run shifted-date problem. Every show is labeled Sold Out, which looks like a template artifact."
+  },
+  {
+    "source": "TPWD Government Canyon events",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Dec 12-Jan 9 programs"
+  },
+  {
+    "source": "The Alamo pressroom and visit pages",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Holiday Movie Night Dec 19 free and Soldiers at the Alamo Jan 9 10 AM to 3 PM."
   },
   {
     "source": "The Boerne Life January 2027",
@@ -472,6 +958,12 @@
     "city": "San Antonio",
     "status": "worked",
     "tip": "Jingle run, Cibolo volunteering, Honey Creek, Bean Mountain, Scenic Overlook, Boerne Farmers Market"
+  },
+  {
+    "source": "The Circuit List",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Things-to-do page opened with the Tuesday weekly schedule, used to expand the four already-tracked Tuesday bar nights to Jan 12. Many more weekly nights exist there than the app currently tracks."
   },
   {
     "source": "The Circuit List karaoke San Antonio guide",
@@ -492,6 +984,30 @@
     "tip": "Sensory Friendly Night was Dec 10, 2026, before window; next listed Mar 5, 2027. Big Day Dec 12, Kids Countdown Dec 31, Free Family Night Jan 4 confirmed."
   },
   {
+    "source": "The DoSeum, Witte Museum, Magik Theatre",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "No new in-window dated family programs confirmed on opened pages. DoSeum Express through Jan 5 and Magik sensory performances were search-snippet only this run. Next Magik mainstage opens Jan 30, outside window."
+  },
+  {
+    "source": "The Lonesome Rose via Tickets.com",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "Only Vincent Neil Emerson Dec 19 on the opened venue page. Snowbyrd Dec 31 came from Do210; San Saba County Jan 8 and Very Old Morris Jan 1 were search-snippet only and not recorded."
+  },
+  {
+    "source": "Ticketmaster Majestic Theatre venue page",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Opened page confirms Phantom Jan 12 7:30 PM and no Jan 11 performance."
+  },
+  {
+    "source": "Ticketmaster Spurs and Frost Bank Center search",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "Search only this run for Jan 11 to 12 check. No Spurs home game those days. Existing Spurs records were left unchanged."
+  },
+  {
     "source": "Ticketmaster Spurs home games",
     "city": "San Antonio",
     "status": "worked",
@@ -504,22 +1020,40 @@
     "tip": "Events list confirms dates and halls; times not shown on list page."
   },
   {
+    "source": "Tobin Center January calendar",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Fade Jan. 11 and Janeane Garofalo Jan. 12 to 13 confirmed. List and detail pages show no start times."
+  },
+  {
+    "source": "Tobin Center January events",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "List confirms Fade Jan 11 and Janeane Garofalo Jan 12 but shows no times or prices, left as See event page."
+  },
+  {
+    "source": "Tobin Center Presents list",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "List confirms Janeane Garofalo Jan 12-13 and Fluffy screening Dec 21; no times on list page. Fade Jan 11 seen in search only, not on opened list, excluded."
+  },
+  {
     "source": "Tobin Center tobincenter.org/events",
     "city": "San Antonio",
     "status": "worked",
     "tip": "Opened events list confirmed Dec 15, 16, 18, 19, 20, 22, 23, 30 and Jan 10 shows. List view did not show times or street address, so those fields are blank. Ballet San Antonio Nutcracker was not on this filtered list."
   },
   {
-    "source": "TPWD Government Canyon events",
-    "city": "San Antonio",
-    "status": "worked",
-    "tip": "Dec 12-Jan 9 programs"
-  },
-  {
     "source": "Trinity University events.trinity.edu/calendar",
     "city": "San Antonio",
     "status": "worked",
     "tip": "Still Becoming gallery Dec 12, 15 to 19 and Palladium Days Dec 12 confirmed. No other public arts events in window before Jan 22 Stieren talk."
+  },
+  {
+    "source": "UTSA Athletics womens basketball schedule release",
+    "city": "San Antonio",
+    "status": "worked",
+    "tip": "Home games Jan 6 North Texas 6:30 PM and Jan 10 Wichita State 2 PM were missing; no UTSA home game Jan 12."
   },
   {
     "source": "UTSA Mens Basketball Schedule 2026-27",
@@ -540,10 +1074,28 @@
     "tip": "December and holidays pages confirm ranges; individual times often need venue pages."
   },
   {
+    "source": "Visit San Antonio, Hemisfair, City Parks and Market Square, River Walk, Frost Bank Center and Spurs, Alamodome",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "Search checks showed no new Jan 12 official events and no changes to existing Spurs, Frost or Alamodome dates in window; Hemisfair holiday dates already in existing list. Detail pages not all opened this run."
+  },
+  {
+    "source": "Witte Museum",
+    "city": "San Antonio",
+    "status": "partial",
+    "tip": "Search showed exhibitions only in January, no new dated program confirmed on an opened page."
+  },
+  {
     "source": "Witte Museum wittemuseum.org Tribe events",
     "city": "San Antonio",
     "status": "worked",
     "tip": "Family Fun category page; Santa Dec 12 and 19, STEAM Sunday Dec 13."
+  },
+  {
+    "source": "TPWD Government Canyon, Guadalupe River and Kronkosky park events",
+    "city": "San Antonio and Boerne",
+    "status": "worked",
+    "tip": "Government Canyon list is complete in window. Guadalupe list strips most titles in text fetch, so pair it with TPWD detail pages. Kronkosky list omits the Jan 1 Bean Mountain afternoon hike that its detail page confirms."
   },
   {
     "source": "Eventbrite networking listings",

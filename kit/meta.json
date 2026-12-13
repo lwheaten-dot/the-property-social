@@ -1,24 +1,12 @@
 {
   "picks": [
     {
-      "id": "annual-sensory-friendly-holiday-celebration-2026-12-12-1100",
-      "line": "Free sensory friendly Santa photos, made with our Rooted and Rising families in mind."
-    },
-    {
-      "id": "kinder-fest-in-downtown-boerne-2026-12-12-1000",
-      "line": "Downtown Boerne at its sweetest, and it is free to wander."
-    },
-    {
-      "id": "pullman-market-tamale-festival-2026-12-12-1300",
-      "line": "Tamales, music and a Saturday crowd at Pullman Market."
-    },
-    {
-      "id": "the-mavericks-and-friends-at-gruene-hall-2026-12-12-2100",
-      "line": "A big Gruene Hall night worth the drive to New Braunfels."
-    },
-    {
       "id": "sensory-friendly-hours-at-zoo-lights-2026-12-13-1600",
-      "line": "Zoo Lights with quieter music, quiet zones and sensory bags."
+      "line": "Zoo Lights with quieter music, quiet zones and sensory bags, today from 4 to 8."
+    },
+    {
+      "id": "kinder-fest-weekend-in-downtown-boerne-2026-12-13-1000",
+      "line": "Downtown Boerne at its sweetest today, and it is free to wander."
     },
     {
       "id": "san-antonio-spurs-vs-la-clippers-2026-12-13-1800",
@@ -49,6 +37,10 @@
       "line": "Boerne Main Plaza market shopping with Hill Country air."
     },
     {
+      "id": "holiday-in-the-garden-at-hemisfair-2026-12-19-1100",
+      "line": "Free family holiday fun in the garden at Hemisfair."
+    },
+    {
       "id": "snow-day-of-play-at-hemisfair-2026-12-20-1600",
       "line": "Free snow play for the kids at Hemisfair."
     },
@@ -57,20 +49,56 @@
       "line": "The Christmas concert that sounds like the season itself."
     },
     {
+      "id": "cafe-and-cuddles-hoppy-holidays-2026-12-22",
+      "line": "A calm, sensory friendly holiday animal cuddle session for your awesome child."
+    },
+    {
       "id": "mariachi-sol-de-mexico-presents-jose-hernandez-merry-achi-ch-2026-12-23-1930",
       "line": "Merry-Achi Christmas at the Tobin, two nights before Christmas."
     },
     {
       "id": "market-square-weekends-live-performances-local-eats-and-art-2026-12-26-1000",
       "line": "Free music, food and art at Market Square the day after Christmas."
+    },
+    {
+      "id": "pearl-farmers-market-2026-12-27",
+      "line": "A slow Sunday morning at the Pearl farmers market between the holidays."
     }
   ],
-  "tip": "For my Rooted and Rising families, Sensory-Friendly Hours at Zoo Lights are Sunday, Dec. 13 from 4 to 8 PM with quieter music and quiet zones. The River Walk lights are free and stay up through Jan. 11, so a weeknight walk skips the weekend crowds.",
+  "tip": "Bundle up Tuesday morning, a freeze is likely after a windy Monday, so cover the plants and check outdoor plans before you go. The River Walk lights are free and stay up through Jan. 11, so a weeknight walk skips the weekend crowds.",
   "openings": [
+    {
+      "name": "Bojangles Far West Side",
+      "city": "San Antonio",
+      "what": "Southern fried chicken restaurant in a former Arby's on the Far West Side, opening Dec. 15",
+      "opened": "2026-12-15",
+      "url": "https://culturemap.com/sanantonio/news/restaurants-bars/bojangles-far-west-side-opening/"
+    },
+    {
+      "name": "7 Brew DeZavala",
+      "city": "San Antonio",
+      "what": "Drive-thru coffee location at 5221 DeZavala Road with grand opening festivities Dec. 11 to 13",
+      "opened": "2026-12-11",
+      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
+    },
+    {
+      "name": "Little Caesars Leon Valley",
+      "city": "San Antonio",
+      "what": "New pizzeria at 6802 Bandera Road in Leon Valley",
+      "opened": "2026-12-06",
+      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
+    },
+    {
+      "name": "Tacos N Salsa Mexican Cafe",
+      "city": "San Antonio",
+      "what": "Tex-Mex breakfast and lunch location at 12020 O'Connor Road",
+      "opened": "2026-12-02",
+      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
+    },
     {
       "name": "Muck and Fuss",
       "city": "San Antonio",
-      "what": "Elevated comfort food, burgers and craft beer at 2422 N Loop 1604 W, grand opening planned Jan 9",
+      "what": "Elevated comfort food, burgers and craft beer at 2422 N Loop 1604 W, grand opening planned Jan. 9",
       "opened": "2026-12-01",
       "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
     },
@@ -89,53 +117,11 @@
       "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
     },
     {
-      "name": "Screaming Goat Yard and Tap",
-      "city": "San Antonio",
-      "what": "New Orleans inspired scratch cuisine, cocktails and live music at 7422 N Loop 1604 W",
-      "opened": "mid-November 2026",
-      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
-    },
-    {
-      "name": "Little Caesars Leon Valley",
-      "city": "San Antonio",
-      "what": "New pizzeria at 6802 Bandera Road in Leon Valley",
-      "opened": "2026-12-06",
-      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
-    },
-    {
-      "name": "Tacos N Salsa Mexican Cafe",
-      "city": "San Antonio",
-      "what": "Tex-Mex breakfast and lunch location at 12020 OConnor Road",
-      "opened": "2026-12-02",
-      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
-    },
-    {
-      "name": "7 Brew DeZavala",
-      "city": "San Antonio",
-      "what": "Drive-thru coffee location at 5221 DeZavala Road with grand opening festivities Dec 11 to 13",
-      "opened": "2026-12-11",
-      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
-    },
-    {
-      "name": "Pan Dulce Bakery and Cafe",
-      "city": "San Antonio",
-      "what": "Mexican bakery and cafe at 4250 TPC Pkwy Suite 101",
-      "opened": "late October 2026",
-      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
-    },
-    {
-      "name": "16th Street Ice House",
-      "city": "San Antonio",
-      "what": "Mexican bar and grill with patio and pickleball at 21819 I-10 W",
-      "opened": "late October 2026",
-      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
-    },
-    {
-      "name": "Pedro's Sports Bar and Pickleball",
-      "city": "San Antonio",
-      "what": "Sports bar with pickleball courts at 527 San Pedro Ave",
-      "opened": "late October 2026",
-      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
+      "name": "Hill & Bach Cellars",
+      "city": "Boerne",
+      "what": "Wine tasting room in the historic Jacob Luckenbach House at 265 N Main St",
+      "opened": "2026-11-27",
+      "url": "https://txwinelover.com/2026/12/hill-bach-cellars/"
     },
     {
       "name": "Santonia Cantina",
@@ -152,21 +138,42 @@
       "url": "https://focusonsanantonio.com/light-bites-nov-20-cafe-bakery-opens-tobin-hill-spot-readies-boerne-site-new-braunfels-riverside-eatery-launches-makerspace-snags-larger-north-side-space/"
     },
     {
+      "name": "Pan&Coffee Go",
+      "city": "San Antonio",
+      "what": "Bakery and coffee drive-thru and walk-up at 1110 Brooklyn Ave in Tobin Hill",
+      "opened": "mid-November 2026",
+      "url": "https://focusonsanantonio.com/light-bites-nov-20-cafe-bakery-opens-tobin-hill-spot-readies-boerne-site-new-braunfels-riverside-eatery-launches-makerspace-snags-larger-north-side-space/"
+    },
+    {
+      "name": "Screaming Goat Yard and Tap",
+      "city": "San Antonio",
+      "what": "New Orleans inspired scratch cuisine, cocktails and live music at 7422 N Loop 1604 W",
+      "opened": "mid-November 2026",
+      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
+    },
+    {
       "name": "Lokal Bar and Grill",
       "city": "New Braunfels",
-      "what": "Gruene restaurant and bar at 1259 Gruene Road Suite 100, soft opening underway when reported Nov 20",
+      "what": "Gruene restaurant and bar at 1259 Gruene Road Suite 100, soft opening underway when reported Nov. 20",
       "opened": "soft opening underway as of 2026-11-20",
       "url": "https://focusonsanantonio.com/light-bites-nov-20-cafe-bakery-opens-tobin-hill-spot-readies-boerne-site-new-braunfels-riverside-eatery-launches-makerspace-snags-larger-north-side-space/"
     },
     {
-      "name": "Hill & Bach Cellars",
-      "city": "Boerne",
-      "what": "Wine tasting room in the historic Jacob Luckenbach House at 265 N Main St",
-      "opened": "2026-11-27",
-      "url": "https://txwinelover.com/2026/12/hill-bach-cellars/"
+      "name": "Pan Dulce Bakery and Cafe",
+      "city": "San Antonio",
+      "what": "Mexican bakery and cafe at 4250 TPC Pkwy Suite 101",
+      "opened": "late October 2026",
+      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
+    },
+    {
+      "name": "16th Street Ice House",
+      "city": "San Antonio",
+      "what": "Mexican bar and grill with patio and pickleball at 21819 I-10 W",
+      "opened": "late October 2026",
+      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
     }
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "codes": {
     "mailerliteAccount": "",
     "mailerliteForm": "",
