@@ -508,7 +508,9 @@ function showView(name){
   currentView=name;
   $$(".view").forEach(v=>v.classList.toggle("on",v.id==="view-"+name));
   $$("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.tab===name));
-  window.scrollTo({top:0,behavior:"smooth"});
+  const active=document.getElementById("view-"+name);
+  if(name==="events")window.scrollTo({top:0,behavior:"smooth"});
+  else if(active)setTimeout(()=>active.scrollIntoView({behavior:"smooth",block:"start"}),30);
   if(name==="plans")renderPlans();
   if(name==="music")renderMusic();
   if(name==="calendar")renderCalendar();
