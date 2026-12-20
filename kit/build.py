@@ -34,10 +34,14 @@ def dedupe(events):
     for e in events:
         if not isinstance(e, dict) or not e.get("title") or not e.get("date"):
             continue
+        # Include start time so same-day matinee and evening shows both stay.
+        m = re.search(r"(\d{1,2}):(\d{2})\s*(AM|PM)", e.get("time") or "", re.I)
+        start = f"{int(m.group(1))}:{m.group(2)}{m.group(3).upper()}" if m else ""
         key = (
             re.sub(r"[^a-z0-9]+", " ", e["title"].lower()).strip(),
             e["date"],
             re.sub(r"[^a-z0-9]+", " ", (e.get("venue") or "").lower()).strip(),
+            start,
         )
         old = seen.get(key)
         if old is None or len(json.dumps(e)) > len(json.dumps(old)):
