@@ -180,6 +180,12 @@ nav.tabs button{text-transform:uppercase;letter-spacing:.1em;font-size:.66rem}
 .lovehere .call{background:var(--gold);color:#2b1a1e}
 .lovehere .text{border:1.5px solid var(--gold);color:#faf5ec}
 .lovehere .broker{margin-top:18px;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:#e8d5a8}
+.break-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.break-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:18px;text-align:left;color:var(--text);cursor:pointer}
+.break-card b{font-family:"Playfair Display",serif;font-size:1.25rem;color:var(--burgundy);display:block}
+.break-card span{color:var(--muted);font-size:.9rem;display:block;margin-top:4px}
+.break-card .n{display:inline-block;background:var(--burgundy);color:#faf5ec;border-radius:999px;padding:3px 12px;font-weight:700;margin-top:10px}
+@media(prefers-color-scheme:dark){.break-card b{color:var(--gold)}}
 </style>
 </head>
 <body>
@@ -223,6 +229,14 @@ nav.tabs button{text-transform:uppercase;letter-spacing:.1em;font-size:.66rem}
         </div>
         <div class="broker">River City Team &middot; KW Heritage</div>
       </div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>Find your vibe</h2><span class="sub">Tap a mood</span></div>
+      <div class="break-grid" id="vibe-grid"></div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>Find your day</h2><span class="sub">By city, today and this week</span></div>
+      <div class="break-grid" id="city-grid"></div>
     </section>
     <section>
       <div class="sec-head"><h2>Find your day</h2><span class="sub">Next 21 days</span></div>
@@ -353,7 +367,7 @@ const mainEvents=allEvents.filter(e=>(e.section||"main")==="main");
 const byId={}; allEvents.forEach(e=>byId[e.id]=e);
 let saved=new Set(JSON.parse(localStorage.getItem("tps-plans")||"[]"));
 let followed=new Set(JSON.parse(localStorage.getItem("tps-venues")||"[]"));
-const state={q:"",big:new Set(),ages:new Set(),chips:new Set(),city:"",day:"",showAll:new Set()};
+const state={q:"",big:new Set(),ages:new Set(),chips:new Set(),city:"",day:"",until:"",showAll:new Set()};
 let toastTimer;
 function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),2400)}
 function timeScore(e){const m=(e.time||"").match(/(\d{1,2})(?::(\d{2}))?\s*(AM|PM)?/i);if(!m)return 12*60;let h=+m[1]%12;if(/pm/i.test(m[3]||""))h+=12;return h*60+(+m[2]||0)}
@@ -433,6 +447,7 @@ function groupHtml(events,limitPerDay){
 }
 function matches(e){
   if(state.day&&e.date!==state.day)return false;
+  if(state.until&&e.date>state.until)return false;
   if(state.city&&e.city!==state.city)return false;
   if(state.q){const hay=(e.title+" "+e.venue+" "+e.city+" "+e.category+" "+(e.description||"")).toLowerCase();
     if(!state.q.toLowerCase().split(/\s+/).every(w=>hay.includes(w)))return false;}
@@ -452,6 +467,22 @@ function matches(e){
     if(c==="networking"&&e.category!=="Networking & Business")return false;
   }
   return true;
+}
+function weekEnd(){const d=parseDate(todayStr());d.setDate(d.getDate()+7);return d.toISOString().slice(0,10)}
+function renderBreakdown(){
+  const today=todayStr(),until=weekEnd();
+  const vibes=[["week","This week","Next 7 days",mainEvents.filter(e=>e.date<=until).length],
+   ["kids","Family day","Kids and family",mainEvents.filter(isKids).length],
+   ["date-night","Date night","Grown and pretty",mainEvents.filter(e=>(e.tags||[]).includes("date-night")).length],
+   ["music","Live music","Every stage",mainEvents.filter(e=>e.category==="Music"||(e.tags||[]).includes("live-music")).length],
+   ["free","Free","No ticket needed",mainEvents.filter(isFree).length],
+   ["sensory","Sensory-friendly","Gathered with love",mainEvents.filter(e=>(e.tags||[]).includes("sensory")).length]];
+  $("#vibe-grid").innerHTML=vibes.map(([k,name,desc,n])=>'<button class="break-card" type="button" data-break="'+k+'"><b>'+name+'</b><span>'+desc+'</span><span class="n">'+n+'</span></button>').join("");
+  const cities=["San Antonio","Boerne","New Braunfels"].map(c=>{
+    const t=mainEvents.filter(e=>e.city===c&&e.date===today).length;
+    const w=mainEvents.filter(e=>e.city===c&&e.date<=until).length;
+    return '<button class="break-card" type="button" data-break-city="'+c+'"><b>'+c+'</b><span>'+t+' today</span><span class="n">'+w+' this week</span></button>'}).join("");
+  $("#city-grid").innerHTML=cities;
 }
 function renderEvents(){
   const list=mainEvents.filter(matches);
@@ -635,6 +666,17 @@ document.addEventListener("click",ev=>{
   const city=ev.target.closest("[data-city]");
   if(city){state.city=state.city===city.dataset.city?"":city.dataset.city;
     renderFilters(); renderEvents(); return;}
+  const brk=ev.target.closest("[data-break]");
+  if(brk){const k=brk.dataset.break; state.big.clear();state.chips.clear();state.city="";state.day="";state.until="";
+    if(k==="week")state.until=weekEnd();
+    else if(k==="music")state.chips.add("music");
+    else state.big.add(k);
+    renderFilters();renderDaystrip();renderEvents();
+    document.getElementById("event-list").scrollIntoView({behavior:"smooth"}); return;}
+  const brkCity=ev.target.closest("[data-break-city]");
+  if(brkCity){state.big.clear();state.chips.clear();state.day="";state.city=brkCity.dataset.breakCity;state.until=weekEnd();
+    renderFilters();renderDaystrip();renderEvents();
+    document.getElementById("event-list").scrollIntoView({behavior:"smooth"}); return;}
   const tab=ev.target.closest("[data-tab]");
   if(tab){showView(tab.dataset.tab); return;}
   const card=ev.target.closest(".card");
@@ -697,7 +739,7 @@ function init(){
   $("#hero-count").textContent=mainEvents.length.toLocaleString()+" events this month, "+free.toLocaleString()+" free, "+kids.toLocaleString()+" for kids.";
   $("#tip-text").textContent=DATA.tip||"Check Latoya's Picks below, then save your favorites with the heart.";
   $("#updated-line").textContent=DATA.updated?("Last updated "+fmtDay(DATA.updated)+"."):"";
-  renderTabs(); renderPicks(); renderDaystrip(); renderFilters(); renderEvents(); renderMore(); loadOptionalCodes(); loadWeather();
+  renderTabs(); renderBreakdown(); renderPicks(); renderDaystrip(); renderFilters(); renderEvents(); renderMore(); loadOptionalCodes(); loadWeather();
   const standalone=window.matchMedia("(display-mode: standalone)").matches||navigator.standalone;
   if(!standalone&&/iPhone|Android/i.test(navigator.userAgent)&&!localStorage.getItem("tps-install-dismissed"))
     $("#install-tip").classList.add("show");
