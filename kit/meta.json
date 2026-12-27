@@ -1,38 +1,6 @@
 {
   "picks": [
     {
-      "id": "snow-day-of-play-at-hemisfair-2026-12-20-1600",
-      "line": "Free snow play for the kids at Hemisfair today."
-    },
-    {
-      "id": "ballet-texas-presents-the-nutcracker-2026-12-20-1900",
-      "line": "The Nutcracker in downtown New Braunfels at the Brauntex tonight."
-    },
-    {
-      "id": "mannheim-steamroller-christmas-2026-12-20-1900",
-      "line": "The Christmas concert that sounds like the season itself."
-    },
-    {
-      "id": "boerne-farmers-market-2026-12-22-1600",
-      "line": "A Tuesday afternoon market in Boerne, good for last minute local gifts."
-    },
-    {
-      "id": "cafe-and-cuddles-hoppy-holidays-2026-12-22",
-      "line": "A calm, sensory friendly holiday animal cuddle session for your awesome child."
-    },
-    {
-      "id": "mariachi-sol-de-mexico-presents-jose-hernandez-merry-achi-ch-2026-12-23-1930",
-      "line": "Merry-Achi Christmas at the Tobin, two nights before Christmas."
-    },
-    {
-      "id": "market-square-weekends-live-performances-local-eats-and-art-2026-12-26-1000",
-      "line": "Free music, food and art at Market Square the day after Christmas."
-    },
-    {
-      "id": "soul-sessions-at-krause-s-cafe-2026-12-26-1800",
-      "line": "Soul Sessions Saturday night at Krause's in New Braunfels."
-    },
-    {
       "id": "pearl-farmers-market-2026-12-27",
       "line": "A slow Sunday morning at the Pearl farmers market between the holidays."
     },
@@ -41,8 +9,16 @@
       "line": "Sunday Spurs basketball at Frost Bank Center."
     },
     {
+      "id": "cafe-and-cuddles-hoppy-holidays-2026-12-28",
+      "line": "A calm, sensory friendly holiday animal cuddle session for your awesome child."
+    },
+    {
+      "id": "boerne-farmers-market-2026-12-29",
+      "line": "A Tuesday afternoon market in Boerne with local food and gifts."
+    },
+    {
       "id": "the-temptations-2026-12-30-1930",
-      "line": "The Temptations live, a classic night out before New Year's Eve."
+      "line": "The Temptations live at the Tobin, a classic night out before New Year's Eve."
     },
     {
       "id": "celebrate-sa-san-antonio-s-official-new-year-s-eve-celebrati-2026-12-31-1800",
@@ -53,6 +29,14 @@
       "line": "Ring in the new year with Pat Green at Gruene Hall."
     },
     {
+      "id": "new-year-s-eve-1929-soiree-and-dinner-at-the-faust-hotel-2026-12-31",
+      "line": "A 1929 style New Year's Eve soiree and dinner at the Faust Hotel in New Braunfels."
+    },
+    {
+      "id": "hair-of-the-dog-day-at-gruene-hall-2027-01-01-1100",
+      "line": "Hair of the Dog Day at Gruene Hall to start the new year easy."
+    },
+    {
       "id": "dale-watson-and-his-lone-stars-2027-01-01",
       "line": "Start the year with Dale Watson at Stable Hall."
     },
@@ -61,11 +45,27 @@
       "line": "A sensory friendly Mass, so more of our families can worship in comfort."
     },
     {
+      "id": "new-braunfels-farmers-market-2027-01-02-0900",
+      "line": "Saturday morning farmers market in New Braunfels."
+    },
+    {
       "id": "soul-sessions-at-gruene-hall-2027-01-03-1830",
       "line": "Soul Sessions at Gruene Hall to close out the holiday stretch."
+    },
+    {
+      "id": "sensory-sensitive-sundays-chuck-e-cheese-helotes-2027-01-03",
+      "line": "Sensory Sensitive Sunday at Chuck E. Cheese in Helotes, with lights dimmed and volume lowered. Call to confirm the time."
+    },
+    {
+      "id": "gallery-opening-tunde-odunlade-and-tim-lister-2027-01-07",
+      "line": "Free gallery opening at the Carver on Thursday evening."
+    },
+    {
+      "id": "boerne-market-days-at-main-plaza-2027-01-09-1000",
+      "line": "Boerne Market Days on Main Plaza, good for a Saturday stroll."
     }
   ],
-  "tip": "Head downtown on a Thursday evening and park free after 5 p.m. in City-owned garages and lots for Downtown Thursday, good for a River Walk lights walk. Just plan ahead for Dec. 31, when that free parking is suspended and event rates apply.",
+  "tip": "Celebrate SA is free downtown on New Year's Eve from 6 p.m. to midnight with midnight fireworks, so plan to arrive early and expect streets around Hemisfair to be busy. If you would rather keep it calm, the River Walk holiday lights stay up through January 11 and walking to see them is free.",
   "openings": [
     {
       "name": "Bludorn's San Antonio",
@@ -82,6 +82,13 @@
       "url": "https://focusonsanantonio.com/light-bites-dec-18-pearl-welcomes-new-lounge-restaurant-coffee-chain-expands-to-alamo-heights-area-riverwalk-hotel-reopens-with-eatery/"
     },
     {
+      "name": "Little Caesars Alyssa Way",
+      "city": "New Braunfels",
+      "what": "Pizza restaurant at 2286 Alyssa Way next to Texan Tea, grand opening Dec. 19",
+      "opened": "2026-12-19",
+      "url": "https://hyperlocalloop.com/little-caesars-opens-new-restaurant-on-alyssa-way-in-new-braunfels/"
+    },
+    {
       "name": "Barberry",
       "city": "San Antonio",
       "what": "American brasserie with a Texas twist inside Sitio El Tropicano at 110 Lexington Ave, dinner from Dec. 18",
@@ -94,6 +101,13 @@
       "what": "Bakery cafe with pastries, cakes, breads and coffee at 5518 N Loop 1604 W Suite 115, opened Dec. 18",
       "opened": "2026-12-18",
       "url": "https://www.restaurantnews.com/paris-baguette-san-antonio-texas-franchise-growth-121626/"
+    },
+    {
+      "name": "April's Chinese Restaurant",
+      "city": "San Antonio",
+      "what": "Family-owned Chinese restaurant at the edge of Southtown, 2030 S Alamo St, reopened after a months-long renovation with a soft opening Dec. 18",
+      "opened": "2026-12-18",
+      "url": "https://focusonsanantonio.com/light-bites-dec-18-pearl-welcomes-new-lounge-restaurant-coffee-chain-expands-to-alamo-heights-area-riverwalk-hotel-reopens-with-eatery/"
     },
     {
       "name": "Blue Bird Lounge",
@@ -115,6 +129,13 @@
       "what": "Southern fried chicken restaurant in a former Arby's on the Far West Side, opened Dec. 15",
       "opened": "2026-12-15",
       "url": "https://culturemap.com/sanantonio/news/restaurants-bars/bojangles-far-west-side-opening/"
+    },
+    {
+      "name": "Tamale Joe and Kup-A-Joe",
+      "city": "New Braunfels",
+      "what": "Tamales and coffee six days a week on North Walnut Avenue, first brick and mortar for Joe Ortega",
+      "opened": "2026-12-15",
+      "url": "https://www.snapfeed.news/article/tamale-joe-serving-tamales-coffee-at-new-restaurant-in-new-braunfels-1456016"
     },
     {
       "name": "7 Brew DeZavala",
@@ -145,35 +166,14 @@
       "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
     },
     {
-      "name": "Los Tios",
-      "city": "San Antonio",
-      "what": "Houston Tex-Mex restaurant in Alamo Heights at 4820 Broadway St",
-      "opened": "2026-11-30",
-      "url": "https://focusonsanantonio.com/light-bites-buzzy-eateries-launch-in-alamo-heights-on-north-side-near-east-side/"
-    },
-    {
       "name": "Hill & Bach Cellars",
       "city": "Boerne",
       "what": "Wine tasting room in the historic Jacob Luckenbach House at 265 N Main St",
       "opened": "2026-11-27",
       "url": "https://txwinelover.com/2026/12/hill-bach-cellars/"
-    },
-    {
-      "name": "Santonia Cantina",
-      "city": "San Antonio",
-      "what": "Borderland cantina at Pearl, 200 E Grayson St Suite 120",
-      "opened": "2026-11-19",
-      "url": "https://focusonsanantonio.com/light-bites-nov-20-cafe-bakery-opens-tobin-hill-spot-readies-boerne-site-new-braunfels-riverside-eatery-launches-makerspace-snags-larger-north-side-space/"
-    },
-    {
-      "name": "Lokal Bar and Grill",
-      "city": "New Braunfels",
-      "what": "Gruene restaurant and bar at 1259 Gruene Road Suite 100, soft opening underway when reported Nov. 20",
-      "opened": "soft opening underway as of 2026-11-20",
-      "url": "https://focusonsanantonio.com/light-bites-nov-20-cafe-bakery-opens-tobin-hill-spot-readies-boerne-site-new-braunfels-riverside-eatery-launches-makerspace-snags-larger-north-side-space/"
     }
   ],
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "codes": {
     "mailerliteAccount": "",
     "mailerliteForm": "",
