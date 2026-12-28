@@ -141,12 +141,12 @@ footer .small{font-size:13px;color:#cdbd97;margin-top:18px;line-height:1.8}
 <li>New Year's Eve picks, Thu Dec 31 <span>Inside only</span></li>
 <li>Exclusive sips — mocktails &amp; a toast <span>Inside only</span></li>
 </ul>
-<form id="guideForm">
+<form id="guideForm" novalidate>
 <div><label for="fname">First name</label><input id="fname" required autocomplete="given-name" placeholder="Your first name"></div>
 <div><label for="contact">Email or phone</label><input id="contact" required placeholder="Where Latoya can reach you"></div>
 <div><label for="path">Renting or buying?</label><select id="path"><option>Renting first</option><option>Buying</option><option>Not sure yet</option></select></div>
-<button class="btn dark" type="submit" style="margin-top:6px">Request your free guide</button>
-<p class="note">This is simply a free guide request — no account, no password. Your guide downloads right here, and one tap sends your picks to Latoya privately. Nobody else sees it.</p>
+<button class="btn dark" id="guideSubmit" type="submit" style="margin-top:6px">Request your free guide</button>
+<p class="note" id="formNote">This is simply a free guide request — no account, no password. Your guide downloads right here, and one tap sends your picks to Latoya privately. Nobody else sees it.</p>
 </form>
 <div id="done">
 <h3 style="font-size:34px">You're in 🤎</h3>
@@ -209,14 +209,21 @@ const bytes=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));
 const url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
 const a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();
 setTimeout(()=>URL.revokeObjectURL(url),4000);}
-$('#dlBtn').onclick=async()=>{for(const p of ['guide-1.js','guide-2.js','guide-3.js'])await loadScript(p);
-window.GUIDE_B64=window.GUIDE_PARTS.join('');await downloadPdf('guide-1.js','GUIDE_B64','New-to-San-Antonio-Guide-Latoya-Wheaten.pdf');};
+$('#dlBtn').onclick=async()=>{const b=$('#dlBtn');b.disabled=true;b.textContent='Preparing your guide…';
+try{if(!window.GUIDE_B64){for(const p of ['guide-1.js','guide-2.js','guide-3.js'])await loadScript(p);window.GUIDE_B64=window.GUIDE_PARTS.join('');}
+const bytes=Uint8Array.from(atob(window.GUIDE_B64),c=>c.charCodeAt(0));const url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
+const a=document.createElement('a');a.href=url;a.download='New-to-San-Antonio-Guide-Latoya-Wheaten.pdf';document.body.appendChild(a);a.click();a.remove();
+setTimeout(()=>URL.revokeObjectURL(url),4000);b.textContent='Download my free guide';}
+catch(err){b.textContent='Tap again to download';}b.disabled=false;};
 $('#iabsLink').onclick=e=>{e.preventDefault();downloadPdf('iabs-data.js','IABS_B64','IABS-Latoya-Wheaten.pdf');};
-$('#guideForm').onsubmit=async e=>{e.preventDefault();
+$('#guideForm').onsubmit=e=>{e.preventDefault();
 const name=$('#fname').value.trim(),contact=$('#contact').value.trim(),path=$('#path').value;
+if(!name||!contact){const n=$('#formNote');n.textContent='Please add your first name and email or phone, then tap again.';n.style.color='#b45a32';(!name?$('#fname'):$('#contact')).focus();return;}
 const lines=[`Hi Latoya, I'm ${name}. I requested your free New to San Antonio guide.`,`Reach me: ${contact}`,`Renting or buying: ${path}`];
 const b=Object.entries(brief);if(b.length)lines.push('','My area brief:',...b.map(([k,v])=>`- ${k} ${v}`));
 if(picks.size)lines.push('','Please check these for me:',...[...picks].map(p=>`- ${p}`));
-try{await fetch('https://formsubmit.co/ajax/L.Wheaten@KW.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:'New to San Antonio guide request — '+name,name:name,contact:contact,renting_or_buying:path,message:lines.join('\n')})});}catch(err){} $('#mailBtn').href='mailto:L.Wheaten@KW.com?subject='+encodeURIComponent('New to San Antonio guide request — '+name)+'&body='+encodeURIComponent(lines.join('\n'));
-$('#guideForm').style.display='none';$('#done').style.display='block';$('#done').scrollIntoView({behavior:'smooth',block:'center'});};
+$('#mailBtn').href='mailto:L.Wheaten@KW.com?subject='+encodeURIComponent('New to San Antonio guide request — '+name)+'&body='+encodeURIComponent(lines.join('\n'));
+$('#guideForm').style.display='none';$('#done').style.display='block';$('#done').scrollIntoView({behavior:'smooth',block:'center'});
+try{const ctl=('AbortController' in window)?new AbortController():null;if(ctl)setTimeout(()=>ctl.abort(),8000);
+fetch('https://formsubmit.co/ajax/L.Wheaten@KW.com',{method:'POST',keepalive:true,signal:ctl?ctl.signal:undefined,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:'New to San Antonio guide request — '+name,name:name,contact:contact,renting_or_buying:path,message:lines.join('\n')})}).catch(()=>{});}catch(err){}};
 </script></body></html>
