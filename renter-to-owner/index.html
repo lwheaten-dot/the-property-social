@@ -431,7 +431,7 @@ footer p{font-size:.9rem;color:var(--muted)}
     if(!form.checkValidity()){ form.reportValidity(); return; }
     var first=document.getElementById('gFirst').value.trim();
     var email=document.getElementById('gEmail').value.trim();
-    try{ fetch('https://formsubmit.co/ajax/L.Wheaten@KW.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({first_name:first,email:email,_subject:'Renter to Owner guide signup — '+first,source:'Renter to Owner San Antonio website'})}).catch(function(){}); }catch(err){}
+    try{ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:'a7cdd9c1-61d4-493d-9bee-362b31ab2e9f',first_name:first,email:email,subject:'Renter to Owner guide signup — '+first,source:'Renter to Owner San Antonio website'})}).catch(function(){}); }catch(err){}
     form.hidden=true;
     var done=document.getElementById('guideDone'); done.hidden=false;
     done.scrollIntoView({behavior:'smooth',block:'center'});
