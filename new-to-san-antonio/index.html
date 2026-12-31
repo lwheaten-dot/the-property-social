@@ -279,4 +279,4 @@ $('#mailBtn').href='mailto:L.Wheaten@KW.com?subject='+encodeURIComponent('New to
 $('#guideForm').style.display='none';$('#done').style.display='block';$('#done').scrollIntoView({behavior:'smooth',block:'center'});
 try{const ctl=('AbortController' in window)?new AbortController():null;if(ctl)setTimeout(()=>ctl.abort(),8000);
 fetch('https://formsubmit.co/ajax/L.Wheaten@KW.com',{method:'POST',keepalive:true,signal:ctl?ctl.signal:undefined,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:'New to San Antonio guide request — '+name,name:name,first_name:first,last_name:last,email:email,phone:phone,contact:contact,renting_or_buying:path,message:lines.join('\n')})}).catch(()=>{});}catch(err){}};
-</script></body></html>
+</script><style>#speakeasy{scroll-margin-top:12px}</style><script id="speakeasy-deep-link">(function(){function go(){if(location.hash==="#speakeasy"){var e=document.getElementById("speakeasy");if(e)e.scrollIntoView({block:"start"});}}window.addEventListener("load",function(){go();setTimeout(go,350);setTimeout(go,1200);});window.addEventListener("hashchange",go);})();</script></body></html>
